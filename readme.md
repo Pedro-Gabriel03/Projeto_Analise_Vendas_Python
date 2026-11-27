@@ -74,7 +74,7 @@ O fluxo do projeto é dividido em etapas:
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/base_projeto_sql_python.git
+git clone https://github.com/Pedro-Gabriel03/Projeto_Analise_Vendas_Python.git
 ```
 
 ### 2. Acessar a pasta
