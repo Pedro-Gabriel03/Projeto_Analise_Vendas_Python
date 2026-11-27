@@ -1,0 +1,31 @@
+﻿produto_id,produto,categoria,preco_unitario,custo_unitario
+1,Fone Bluetooth,Eletrônicos,173.16,129.63
+2,Mouse sem fio,Eletrônicos,662.53,503.89
+3,Teclado mecânico,Eletrônicos,909.37,546.06
+4,Monitor,Eletrônicos,1153.73,596.1
+5,Webcam,Eletrônicos,863.84,401.44
+6,Caixa de som,Eletrônicos,571.57,265.06
+7,Carregador USB,Eletrônicos,167.76,98.13
+8,SSD,Eletrônicos,324.72,184.2
+9,Cafeteira,Casa,236.42,115.36
+10,Liquidificador,Casa,1190.95,552.01
+11,Luminária,Casa,203.89,110.68
+12,Ventilador,Casa,496.11,314.56
+13,Jogo de panelas,Casa,388.01,236.28
+14,Organizador,Casa,839.61,461.74
+15,Cadeira escritório,Escritório,403.62,305.28
+16,Mesa compacta,Escritório,77.15,61.61
+17,Suporte notebook,Escritório,789.88,629.39
+18,Caderno,Escritório,120.46,77.77
+19,Caneta premium,Escritório,1140.73,527.14
+20,Mochila,Escritório,983.57,516.03
+21,Garrafa térmica,Esporte,459.12,344.59
+22,Tapete yoga,Esporte,1228.22,623.31
+23,Corda de pular,Esporte,827.17,419.65
+24,Bola de futebol,Esporte,879.41,473.98
+25,Halteres,Esporte,1344.21,637.61
+26,Relógio,Acessórios,810.3,424.57
+27,Óculos de sol,Acessórios,84.74,44.92
+28,Carteira,Acessórios,72.68,40.18
+29,Boné,Acessórios,1154.98,649.59
+30,Cinto,Acessórios,485.69,313.91

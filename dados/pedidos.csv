@@ -1,0 +1,1801 @@
+﻿pedido_id,cliente_id,data_pedido,status,forma_pagamento
+1,137,2024-11-30,Concluído,Cartão de crédito
+2,108,2024-01-16,Concluído,Cartão de crédito
+3,293,2024-11-19,Concluído,Cartão de crédito
+4,241,2024-08-13,Concluído,Cartão de débito
+5,40,2024-06-18,Concluído,Cartão de débito
+6,181,2026-02-19,Cancelado,Pix
+7,60,2026-09-20,Concluído,Cartão de crédito
+8,99,2026-01-07,Enviado,Pix
+9,12,2026-10-05,Concluído,Pix
+10,72,2025-05-15,Concluído,Cartão de crédito
+11,103,2025-08-11,Concluído,Cartão de crédito
+12,3,2024-01-22,Concluído,Cartão de crédito
+13,93,2026-01-24,Concluído,Cartão de crédito
+14,225,2025-06-13,Concluído,Cartão de crédito
+15,10,2026-07-07,Concluído,Cartão de crédito
+16,20,2026-08-26,Concluído,Cartão de crédito
+17,5,2026-10-11,Concluído,Cartão de débito
+18,245,2025-11-18,Concluído,Pix
+19,265,2026-05-16,Concluído,Cartão de crédito
+20,52,2026-02-25,Concluído,Pix
+21,10,2026-11-15,Concluído,Cartão de crédito
+22,77,2025-10-11,Concluído,Pix
+23,5,2025-07-14,Cancelado,Cartão de crédito
+24,30,2026-09-06,Concluído,Cartão de crédito
+25,180,2026-01-30,Concluído,Cartão de crédito
+26,281,2024-09-22,Cancelado,Pix
+27,267,2026-02-16,Concluído,Boleto
+28,92,2025-04-27,Concluído,Pix
+29,196,2024-07-01,Concluído,Boleto
+30,173,2026-08-13,Concluído,Cartão de crédito
+31,49,2024-12-25,Concluído,Cartão de crédito
+32,172,2025-02-17,Em processamento,Cartão de crédito
+33,189,2025-04-05,Concluído,Boleto
+34,86,2024-04-21,Concluído,Boleto
+35,119,2026-07-29,Concluído,Boleto
+36,118,2026-02-01,Concluído,Pix
+37,192,2024-02-18,Concluído,Pix
+38,21,2025-08-18,Concluído,Pix
+39,196,2024-06-09,Concluído,Cartão de crédito
+40,294,2024-12-09,Concluído,Boleto
+41,268,2025-12-09,Enviado,Pix
+42,260,2025-11-18,Concluído,Boleto
+43,213,2025-10-07,Concluído,Cartão de crédito
+44,294,2025-05-30,Cancelado,Cartão de crédito
+45,270,2025-08-18,Concluído,Cartão de débito
+46,203,2026-03-30,Concluído,Cartão de crédito
+47,216,2026-11-24,Cancelado,Cartão de débito
+48,61,2024-08-01,Concluído,Pix
+49,233,2025-12-04,Concluído,Cartão de crédito
+50,174,2025-06-03,Cancelado,Cartão de crédito
+51,118,2026-06-28,Concluído,Cartão de crédito
+52,73,2025-02-23,Concluído,Cartão de crédito
+53,294,2025-01-29,Concluído,Boleto
+54,35,2024-06-18,Concluído,Boleto
+55,92,2024-10-26,Cancelado,Pix
+56,108,2026-06-01,Concluído,Pix
+57,287,2026-07-31,Concluído,Pix
+58,194,2024-09-13,Cancelado,Cartão de crédito
+59,215,2024-10-21,Concluído,Cartão de débito
+60,119,2026-02-14,Concluído,Cartão de crédito
+61,218,2025-02-04,Concluído,Pix
+62,13,2026-06-10,Cancelado,Cartão de crédito
+63,138,2024-02-18,Concluído,Pix
+64,283,2024-04-13,Concluído,Pix
+65,226,2025-05-03,Enviado,Pix
+66,188,2025-07-17,Concluído,Pix
+67,8,2026-09-16,Cancelado,Cartão de crédito
+68,273,2026-03-07,Em processamento,Cartão de débito
+69,248,2024-01-10,Em processamento,Cartão de débito
+70,221,2024-12-19,Concluído,Pix
+71,164,2024-02-09,Concluído,Pix
+72,112,2025-12-02,Cancelado,Boleto
+73,217,2026-01-22,Concluído,Cartão de crédito
+74,216,2025-11-04,Concluído,Pix
+75,124,2025-05-14,Concluído,Cartão de crédito
+76,57,2024-12-03,Enviado,Cartão de crédito
+77,108,2025-07-06,Concluído,Pix
+78,284,2025-09-01,Concluído,Pix
+79,248,2025-01-13,Concluído,Cartão de crédito
+80,91,2025-05-18,Concluído,Pix
+81,135,2026-02-10,Concluído,Cartão de crédito
+82,237,2024-02-21,Em processamento,Cartão de crédito
+83,108,2025-03-25,Concluído,Pix
+84,141,2024-06-23,Concluído,Boleto
+85,93,2025-10-29,Concluído,Boleto
+86,45,2024-03-22,Concluído,Cartão de débito
+87,44,2025-04-29,Concluído,Boleto
+88,81,2025-01-29,Concluído,Pix
+89,63,2025-01-26,Concluído,Cartão de crédito
+90,253,2024-12-16,Concluído,Cartão de crédito
+91,197,2026-09-20,Concluído,Pix
+92,142,2026-07-31,Concluído,Cartão de crédito
+93,235,2025-09-19,Concluído,Cartão de crédito
+94,251,2024-12-29,Concluído,Pix
+95,278,2024-06-14,Cancelado,Pix
+96,208,2026-09-07,Concluído,Pix
+97,96,2026-01-27,Cancelado,Cartão de débito
+98,272,2024-06-04,Concluído,Pix
+99,72,2026-10-13,Concluído,Cartão de débito
+100,28,2026-10-26,Concluído,Boleto
+101,73,2026-07-08,Concluído,Boleto
+102,294,2025-03-21,Concluído,Pix
+103,73,2026-05-19,Concluído,Boleto
+104,141,2025-06-12,Concluído,Cartão de crédito
+105,44,2024-01-13,Concluído,Cartão de crédito
+106,237,2026-05-07,Concluído,Pix
+107,93,2025-05-08,Concluído,Cartão de débito
+108,76,2026-02-01,Concluído,Pix
+109,209,2025-02-08,Enviado,Cartão de crédito
+110,292,2024-01-17,Concluído,Boleto
+111,34,2024-02-14,Concluído,Cartão de crédito
+112,106,2025-08-11,Enviado,Pix
+113,181,2026-09-18,Concluído,Boleto
+114,42,2026-03-18,Concluído,Cartão de crédito
+115,156,2025-06-10,Em processamento,Cartão de crédito
+116,231,2025-10-22,Concluído,Cartão de crédito
+117,95,2024-11-21,Cancelado,Cartão de crédito
+118,73,2024-07-30,Concluído,Boleto
+119,98,2025-02-14,Enviado,Pix
+120,7,2024-09-16,Concluído,Pix
+121,278,2024-08-04,Enviado,Cartão de crédito
+122,16,2025-01-11,Concluído,Pix
+123,12,2024-02-02,Concluído,Cartão de débito
+124,172,2025-08-27,Concluído,Cartão de débito
+125,122,2026-06-22,Concluído,Cartão de crédito
+126,279,2026-07-25,Concluído,Cartão de débito
+127,114,2024-06-23,Em processamento,Pix
+128,16,2026-10-16,Enviado,Pix
+129,245,2025-10-07,Concluído,Pix
+130,126,2024-01-01,Concluído,Pix
+131,15,2025-01-15,Cancelado,Cartão de crédito
+132,37,2025-01-10,Concluído,Cartão de crédito
+133,144,2026-06-12,Concluído,Boleto
+134,174,2024-10-11,Concluído,Pix
+135,178,2026-04-22,Concluído,Cartão de crédito
+136,189,2026-09-10,Enviado,Cartão de crédito
+137,85,2025-05-17,Concluído,Pix
+138,284,2024-02-28,Concluído,Cartão de crédito
+139,285,2025-05-08,Concluído,Pix
+140,31,2025-07-07,Concluído,Cartão de crédito
+141,187,2024-06-19,Concluído,Boleto
+142,23,2024-02-14,Concluído,Cartão de crédito
+143,158,2025-08-05,Cancelado,Boleto
+144,120,2025-03-04,Concluído,Pix
+145,155,2024-09-21,Concluído,Pix
+146,189,2026-05-17,Concluído,Boleto
+147,269,2025-12-30,Concluído,Pix
+148,246,2025-06-07,Cancelado,Pix
+149,14,2025-06-30,Concluído,Pix
+150,140,2024-11-02,Concluído,Pix
+151,145,2025-07-09,Cancelado,Pix
+152,229,2024-09-14,Concluído,Cartão de crédito
+153,57,2026-10-13,Concluído,Pix
+154,178,2026-04-24,Concluído,Boleto
+155,220,2024-12-22,Concluído,Pix
+156,4,2024-06-30,Concluído,Cartão de débito
+157,170,2026-05-05,Concluído,Pix
+158,114,2025-12-07,Concluído,Boleto
+159,55,2025-06-29,Cancelado,Cartão de débito
+160,221,2026-10-12,Em processamento,Boleto
+161,201,2026-08-30,Concluído,Cartão de crédito
+162,17,2025-12-23,Concluído,Boleto
+163,38,2026-07-20,Concluído,Cartão de crédito
+164,74,2026-06-26,Concluído,Pix
+165,88,2026-10-24,Concluído,Cartão de crédito
+166,180,2026-02-08,Concluído,Cartão de crédito
+167,116,2026-04-18,Concluído,Pix
+168,166,2024-05-12,Concluído,Cartão de crédito
+169,226,2025-03-28,Enviado,Cartão de débito
+170,210,2025-12-03,Concluído,Cartão de crédito
+171,208,2024-02-16,Em processamento,Pix
+172,232,2026-06-04,Concluído,Cartão de crédito
+173,53,2024-03-07,Concluído,Boleto
+174,75,2024-04-24,Em processamento,Cartão de crédito
+175,217,2024-02-05,Concluído,Pix
+176,238,2025-05-28,Concluído,Pix
+177,62,2024-04-09,Em processamento,Cartão de débito
+178,236,2025-06-03,Concluído,Pix
+179,55,2024-10-12,Concluído,Cartão de crédito
+180,115,2026-04-04,Enviado,Boleto
+181,144,2024-04-26,Concluído,Pix
+182,183,2024-08-20,Concluído,Cartão de crédito
+183,293,2024-11-28,Concluído,Cartão de crédito
+184,283,2026-01-30,Concluído,Cartão de débito
+185,101,2026-01-08,Concluído,Boleto
+186,104,2025-04-12,Concluído,Boleto
+187,16,2025-03-28,Concluído,Pix
+188,196,2025-06-29,Concluído,Cartão de débito
+189,237,2026-03-23,Concluído,Boleto
+190,100,2025-03-08,Concluído,Pix
+191,191,2026-06-23,Enviado,Pix
+192,206,2024-08-13,Em processamento,Pix
+193,162,2025-12-11,Concluído,Pix
+194,156,2025-02-12,Concluído,Cartão de crédito
+195,206,2024-10-10,Concluído,Cartão de crédito
+196,289,2024-06-03,Concluído,Pix
+197,221,2024-11-03,Concluído,Cartão de crédito
+198,180,2026-02-18,Concluído,Pix
+199,224,2024-12-22,Concluído,Cartão de débito
+200,64,2026-01-21,Concluído,Boleto
+201,96,2024-07-28,Concluído,Pix
+202,46,2026-10-10,Concluído,Pix
+203,82,2025-07-05,Concluído,Cartão de crédito
+204,228,2026-11-01,Concluído,Pix
+205,203,2024-08-16,Concluído,Cartão de débito
+206,52,2026-05-18,Concluído,Cartão de crédito
+207,275,2025-02-16,Concluído,Cartão de débito
+208,43,2025-03-29,Em processamento,Cartão de crédito
+209,201,2024-11-09,Concluído,Cartão de débito
+210,213,2024-10-16,Concluído,Boleto
+211,42,2026-06-28,Concluído,Boleto
+212,126,2025-10-07,Concluído,Cartão de crédito
+213,125,2025-06-23,Concluído,Pix
+214,204,2025-03-21,Concluído,Pix
+215,139,2025-09-10,Concluído,Pix
+216,278,2024-02-12,Concluído,Cartão de crédito
+217,196,2026-01-28,Concluído,Cartão de crédito
+218,138,2024-11-25,Concluído,Cartão de crédito
+219,165,2025-06-04,Concluído,Cartão de crédito
+220,266,2025-06-23,Concluído,Boleto
+221,279,2026-04-29,Concluído,Boleto
+222,210,2024-11-05,Em processamento,Cartão de crédito
+223,109,2025-10-14,Concluído,Cartão de crédito
+224,105,2024-10-07,Concluído,Cartão de débito
+225,225,2025-01-18,Em processamento,Pix
+226,158,2024-09-09,Concluído,Cartão de crédito
+227,288,2026-04-17,Concluído,Cartão de crédito
+228,73,2025-08-26,Concluído,Pix
+229,196,2024-09-13,Concluído,Cartão de crédito
+230,90,2026-11-02,Concluído,Boleto
+231,62,2025-01-29,Concluído,Cartão de crédito
+232,158,2024-12-22,Concluído,Boleto
+233,293,2026-08-21,Concluído,Cartão de débito
+234,119,2024-04-21,Concluído,Pix
+235,137,2025-11-10,Concluído,Pix
+236,287,2026-02-04,Concluído,Cartão de crédito
+237,67,2024-02-21,Concluído,Cartão de crédito
+238,100,2025-04-11,Concluído,Cartão de crédito
+239,55,2024-02-13,Concluído,Boleto
+240,189,2025-12-03,Concluído,Cartão de crédito
+241,12,2026-03-09,Concluído,Boleto
+242,17,2025-05-04,Enviado,Boleto
+243,184,2026-11-08,Enviado,Cartão de crédito
+244,183,2026-11-14,Concluído,Pix
+245,50,2024-02-02,Concluído,Cartão de crédito
+246,258,2025-07-14,Concluído,Boleto
+247,154,2024-07-28,Concluído,Cartão de débito
+248,90,2026-01-16,Concluído,Boleto
+249,22,2024-01-19,Concluído,Pix
+250,249,2026-03-20,Concluído,Pix
+251,163,2025-07-13,Em processamento,Cartão de crédito
+252,144,2026-09-09,Concluído,Boleto
+253,300,2024-03-16,Enviado,Pix
+254,183,2025-11-07,Concluído,Cartão de crédito
+255,17,2026-06-20,Concluído,Pix
+256,88,2025-12-05,Enviado,Cartão de crédito
+257,142,2025-09-14,Concluído,Pix
+258,95,2024-09-11,Em processamento,Boleto
+259,163,2024-09-25,Concluído,Cartão de crédito
+260,128,2026-01-09,Concluído,Boleto
+261,145,2026-07-11,Enviado,Pix
+262,75,2026-01-31,Concluído,Cartão de crédito
+263,235,2024-09-10,Concluído,Boleto
+264,123,2026-09-18,Concluído,Cartão de débito
+265,288,2026-05-21,Em processamento,Boleto
+266,51,2025-10-02,Concluído,Cartão de crédito
+267,1,2024-07-20,Concluído,Cartão de crédito
+268,207,2026-02-01,Concluído,Cartão de crédito
+269,273,2026-08-17,Cancelado,Cartão de débito
+270,139,2025-10-07,Concluído,Cartão de crédito
+271,89,2024-11-18,Concluído,Boleto
+272,31,2025-04-08,Concluído,Cartão de crédito
+273,185,2024-11-03,Concluído,Boleto
+274,191,2024-08-08,Cancelado,Cartão de crédito
+275,123,2025-08-30,Em processamento,Boleto
+276,207,2025-08-14,Concluído,Cartão de crédito
+277,29,2026-10-14,Concluído,Cartão de crédito
+278,246,2024-11-02,Concluído,Cartão de crédito
+279,143,2024-05-28,Concluído,Cartão de crédito
+280,15,2024-09-27,Concluído,Cartão de crédito
+281,156,2025-03-28,Concluído,Cartão de crédito
+282,105,2024-11-15,Concluído,Pix
+283,246,2024-08-18,Concluído,Pix
+284,132,2024-06-10,Concluído,Pix
+285,43,2025-08-21,Concluído,Cartão de crédito
+286,214,2026-10-20,Concluído,Boleto
+287,200,2026-06-25,Concluído,Boleto
+288,67,2025-04-19,Concluído,Cartão de crédito
+289,116,2026-05-23,Cancelado,Cartão de crédito
+290,78,2025-08-14,Concluído,Cartão de crédito
+291,116,2024-09-01,Concluído,Cartão de crédito
+292,85,2025-07-11,Concluído,Cartão de crédito
+293,56,2025-02-21,Concluído,Pix
+294,13,2025-04-24,Concluído,Pix
+295,28,2024-05-12,Enviado,Pix
+296,68,2026-05-24,Concluído,Pix
+297,180,2025-09-12,Enviado,Cartão de débito
+298,219,2025-08-18,Concluído,Cartão de crédito
+299,34,2025-04-20,Enviado,Cartão de débito
+300,152,2025-02-16,Concluído,Boleto
+301,162,2026-07-07,Concluído,Pix
+302,209,2026-05-07,Concluído,Cartão de crédito
+303,124,2025-07-12,Concluído,Cartão de crédito
+304,120,2026-08-09,Concluído,Pix
+305,288,2025-01-31,Concluído,Pix
+306,134,2025-04-16,Concluído,Pix
+307,120,2024-09-15,Concluído,Boleto
+308,228,2025-07-21,Concluído,Boleto
+309,8,2024-08-22,Concluído,Pix
+310,100,2024-08-05,Concluído,Boleto
+311,39,2024-04-05,Concluído,Cartão de crédito
+312,185,2025-09-04,Concluído,Pix
+313,16,2024-09-25,Concluído,Cartão de crédito
+314,180,2026-01-23,Concluído,Boleto
+315,152,2025-01-12,Concluído,Cartão de crédito
+316,209,2026-01-21,Enviado,Cartão de crédito
+317,57,2024-06-04,Concluído,Pix
+318,106,2025-03-01,Concluído,Pix
+319,18,2024-06-19,Concluído,Pix
+320,8,2025-07-17,Concluído,Pix
+321,205,2025-03-28,Enviado,Pix
+322,44,2025-05-11,Concluído,Cartão de crédito
+323,213,2024-01-14,Concluído,Cartão de crédito
+324,50,2026-01-18,Concluído,Boleto
+325,205,2026-04-11,Concluído,Cartão de débito
+326,120,2024-10-16,Concluído,Boleto
+327,201,2024-03-03,Concluído,Cartão de crédito
+328,157,2026-06-12,Concluído,Boleto
+329,154,2026-01-01,Concluído,Cartão de crédito
+330,215,2025-12-06,Concluído,Cartão de crédito
+331,9,2024-03-17,Concluído,Cartão de crédito
+332,156,2026-05-08,Concluído,Pix
+333,92,2026-03-04,Concluído,Pix
+334,35,2024-07-17,Concluído,Cartão de crédito
+335,123,2026-11-26,Em processamento,Cartão de débito
+336,87,2025-05-25,Concluído,Pix
+337,229,2024-06-27,Em processamento,Pix
+338,228,2026-01-24,Concluído,Pix
+339,23,2025-11-24,Concluído,Pix
+340,260,2024-02-10,Concluído,Pix
+341,248,2025-07-13,Concluído,Cartão de crédito
+342,242,2025-01-02,Concluído,Boleto
+343,294,2024-03-02,Concluído,Pix
+344,300,2025-03-03,Concluído,Cartão de crédito
+345,220,2025-01-30,Concluído,Pix
+346,102,2024-01-28,Concluído,Boleto
+347,193,2024-12-24,Concluído,Cartão de crédito
+348,25,2026-08-31,Cancelado,Cartão de crédito
+349,291,2025-01-30,Concluído,Pix
+350,23,2026-04-22,Concluído,Pix
+351,187,2026-11-27,Concluído,Boleto
+352,266,2024-03-27,Concluído,Boleto
+353,249,2024-06-04,Concluído,Cartão de crédito
+354,55,2025-12-28,Concluído,Pix
+355,38,2026-10-09,Cancelado,Boleto
+356,289,2024-01-27,Concluído,Cartão de crédito
+357,231,2026-05-16,Concluído,Pix
+358,18,2025-12-28,Concluído,Cartão de crédito
+359,278,2024-05-23,Concluído,Boleto
+360,84,2026-02-13,Concluído,Pix
+361,48,2026-11-06,Enviado,Cartão de crédito
+362,299,2025-08-05,Concluído,Boleto
+363,192,2026-08-06,Enviado,Cartão de crédito
+364,61,2026-07-06,Concluído,Cartão de crédito
+365,276,2024-04-26,Concluído,Pix
+366,263,2024-08-01,Cancelado,Pix
+367,83,2026-09-20,Em processamento,Boleto
+368,180,2024-03-19,Concluído,Pix
+369,55,2025-01-05,Concluído,Cartão de crédito
+370,18,2026-07-18,Cancelado,Cartão de crédito
+371,8,2026-04-17,Concluído,Boleto
+372,266,2025-06-24,Enviado,Cartão de crédito
+373,160,2025-11-07,Concluído,Cartão de crédito
+374,226,2024-03-23,Enviado,Cartão de crédito
+375,6,2025-07-28,Enviado,Cartão de crédito
+376,190,2025-07-21,Concluído,Cartão de débito
+377,271,2026-10-05,Concluído,Cartão de débito
+378,122,2024-03-26,Concluído,Pix
+379,176,2026-07-11,Concluído,Pix
+380,205,2025-05-26,Concluído,Boleto
+381,122,2024-02-08,Concluído,Boleto
+382,54,2026-05-30,Concluído,Cartão de crédito
+383,243,2024-08-20,Concluído,Pix
+384,260,2025-11-07,Concluído,Cartão de crédito
+385,268,2024-02-15,Em processamento,Cartão de crédito
+386,143,2025-12-10,Concluído,Pix
+387,190,2024-11-19,Concluído,Cartão de crédito
+388,270,2024-07-10,Concluído,Pix
+389,132,2024-11-26,Concluído,Cartão de crédito
+390,2,2024-10-05,Concluído,Cartão de débito
+391,179,2026-11-23,Concluído,Boleto
+392,6,2024-08-08,Cancelado,Boleto
+393,91,2024-03-03,Cancelado,Pix
+394,190,2025-02-19,Cancelado,Cartão de débito
+395,32,2026-08-11,Concluído,Boleto
+396,51,2025-01-14,Concluído,Pix
+397,152,2025-07-02,Concluído,Cartão de débito
+398,55,2025-12-17,Concluído,Cartão de crédito
+399,257,2026-07-22,Enviado,Cartão de crédito
+400,143,2024-09-30,Concluído,Cartão de débito
+401,106,2026-07-16,Concluído,Pix
+402,167,2026-10-18,Concluído,Pix
+403,257,2025-01-10,Concluído,Cartão de crédito
+404,289,2025-06-04,Concluído,Cartão de débito
+405,158,2026-07-31,Concluído,Cartão de crédito
+406,91,2026-09-08,Concluído,Cartão de crédito
+407,240,2025-03-03,Em processamento,Pix
+408,125,2024-01-04,Concluído,Boleto
+409,294,2024-06-21,Concluído,Cartão de crédito
+410,296,2026-02-09,Concluído,Cartão de crédito
+411,88,2025-10-24,Em processamento,Pix
+412,277,2026-11-25,Concluído,Cartão de crédito
+413,103,2024-07-08,Concluído,Cartão de crédito
+414,160,2025-08-06,Concluído,Pix
+415,218,2025-08-11,Concluído,Pix
+416,247,2026-01-26,Concluído,Boleto
+417,139,2025-03-13,Concluído,Cartão de débito
+418,217,2024-12-31,Enviado,Cartão de débito
+419,260,2026-09-14,Concluído,Pix
+420,67,2025-02-03,Concluído,Cartão de crédito
+421,160,2024-04-23,Cancelado,Cartão de crédito
+422,190,2026-02-11,Concluído,Boleto
+423,36,2025-07-30,Concluído,Cartão de crédito
+424,88,2025-09-29,Concluído,Cartão de crédito
+425,164,2025-08-30,Concluído,Cartão de crédito
+426,55,2024-10-18,Concluído,Pix
+427,191,2024-09-05,Concluído,Boleto
+428,173,2025-11-15,Concluído,Cartão de crédito
+429,143,2024-10-12,Concluído,Cartão de crédito
+430,80,2024-04-21,Concluído,Pix
+431,265,2026-09-25,Em processamento,Cartão de débito
+432,113,2025-08-30,Enviado,Cartão de crédito
+433,128,2026-11-20,Concluído,Pix
+434,34,2026-02-02,Cancelado,Cartão de crédito
+435,204,2025-01-03,Concluído,Pix
+436,200,2026-05-27,Concluído,Cartão de crédito
+437,187,2026-07-27,Concluído,Pix
+438,97,2025-11-13,Concluído,Cartão de crédito
+439,186,2025-07-06,Enviado,Cartão de crédito
+440,199,2026-09-17,Concluído,Pix
+441,202,2024-09-29,Concluído,Cartão de crédito
+442,201,2025-10-11,Concluído,Boleto
+443,220,2025-03-01,Concluído,Pix
+444,111,2026-10-23,Enviado,Cartão de débito
+445,257,2026-11-03,Concluído,Cartão de débito
+446,107,2026-11-20,Cancelado,Pix
+447,89,2025-03-22,Concluído,Pix
+448,135,2024-12-27,Concluído,Cartão de crédito
+449,35,2024-05-08,Concluído,Boleto
+450,225,2024-05-09,Concluído,Cartão de débito
+451,119,2026-11-02,Concluído,Pix
+452,15,2026-03-03,Concluído,Pix
+453,200,2026-02-22,Concluído,Cartão de crédito
+454,261,2026-11-06,Concluído,Pix
+455,140,2026-03-21,Concluído,Cartão de débito
+456,120,2026-05-30,Concluído,Cartão de crédito
+457,42,2025-10-19,Concluído,Cartão de crédito
+458,195,2024-01-08,Enviado,Pix
+459,274,2025-05-28,Concluído,Boleto
+460,232,2026-04-21,Concluído,Cartão de crédito
+461,175,2024-11-20,Em processamento,Cartão de crédito
+462,146,2026-11-21,Concluído,Pix
+463,117,2026-03-02,Concluído,Cartão de crédito
+464,194,2026-06-29,Concluído,Cartão de crédito
+465,25,2024-11-27,Enviado,Cartão de crédito
+466,150,2024-03-22,Concluído,Boleto
+467,180,2026-04-14,Enviado,Cartão de crédito
+468,249,2026-05-10,Concluído,Cartão de débito
+469,240,2025-08-22,Concluído,Boleto
+470,157,2026-10-12,Concluído,Cartão de crédito
+471,81,2025-10-27,Concluído,Boleto
+472,158,2024-09-28,Concluído,Cartão de crédito
+473,269,2025-03-02,Concluído,Pix
+474,232,2025-06-01,Cancelado,Pix
+475,223,2026-04-06,Concluído,Cartão de crédito
+476,18,2025-10-11,Concluído,Cartão de crédito
+477,112,2026-06-14,Cancelado,Pix
+478,143,2025-12-17,Concluído,Pix
+479,112,2025-05-29,Concluído,Cartão de crédito
+480,138,2025-02-21,Concluído,Cartão de crédito
+481,275,2025-02-20,Em processamento,Cartão de crédito
+482,216,2025-08-12,Concluído,Cartão de crédito
+483,129,2025-10-22,Enviado,Pix
+484,106,2024-07-19,Concluído,Cartão de crédito
+485,173,2025-04-11,Concluído,Boleto
+486,46,2024-04-12,Enviado,Pix
+487,61,2026-04-21,Concluído,Cartão de crédito
+488,208,2025-02-28,Concluído,Pix
+489,69,2024-10-19,Concluído,Cartão de crédito
+490,204,2025-09-29,Concluído,Cartão de crédito
+491,187,2024-02-24,Concluído,Boleto
+492,227,2024-10-07,Concluído,Boleto
+493,248,2026-05-28,Concluído,Cartão de crédito
+494,18,2024-04-24,Concluído,Cartão de crédito
+495,152,2024-05-05,Concluído,Cartão de crédito
+496,71,2025-10-17,Concluído,Boleto
+497,66,2025-11-28,Cancelado,Boleto
+498,258,2024-03-05,Em processamento,Boleto
+499,216,2026-03-29,Concluído,Cartão de crédito
+500,73,2026-09-08,Concluído,Cartão de crédito
+501,40,2024-10-07,Concluído,Cartão de crédito
+502,180,2025-07-06,Concluído,Cartão de crédito
+503,286,2024-03-17,Concluído,Cartão de crédito
+504,226,2024-12-26,Concluído,Cartão de crédito
+505,232,2025-10-05,Concluído,Boleto
+506,163,2025-04-08,Concluído,Cartão de crédito
+507,13,2025-02-24,Concluído,Boleto
+508,239,2024-09-08,Concluído,Cartão de crédito
+509,46,2024-12-21,Concluído,Pix
+510,245,2026-08-20,Enviado,Cartão de crédito
+511,145,2026-07-07,Concluído,Boleto
+512,2,2026-11-13,Concluído,Boleto
+513,188,2026-09-05,Concluído,Pix
+514,61,2026-09-20,Concluído,Cartão de crédito
+515,296,2026-10-15,Em processamento,Pix
+516,34,2024-11-06,Concluído,Cartão de crédito
+517,157,2025-05-22,Concluído,Pix
+518,83,2025-06-19,Concluído,Boleto
+519,86,2024-08-26,Concluído,Cartão de crédito
+520,33,2024-08-01,Concluído,Pix
+521,161,2024-09-20,Concluído,Boleto
+522,173,2026-05-05,Concluído,Pix
+523,213,2025-09-21,Concluído,Pix
+524,203,2024-11-28,Concluído,Pix
+525,37,2024-05-25,Concluído,Pix
+526,233,2024-10-01,Concluído,Cartão de crédito
+527,241,2026-10-20,Concluído,Cartão de crédito
+528,289,2026-09-20,Concluído,Cartão de débito
+529,171,2024-06-01,Concluído,Cartão de crédito
+530,202,2025-05-30,Em processamento,Cartão de crédito
+531,292,2024-02-05,Concluído,Boleto
+532,298,2024-03-06,Concluído,Pix
+533,164,2025-02-06,Concluído,Cartão de crédito
+534,27,2026-06-25,Concluído,Cartão de crédito
+535,277,2024-03-07,Em processamento,Pix
+536,223,2025-04-01,Concluído,Pix
+537,264,2025-07-22,Concluído,Boleto
+538,8,2024-04-22,Concluído,Cartão de crédito
+539,291,2025-12-24,Concluído,Cartão de crédito
+540,61,2025-02-12,Enviado,Pix
+541,169,2026-06-28,Concluído,Cartão de crédito
+542,202,2025-02-22,Concluído,Pix
+543,49,2025-02-28,Concluído,Cartão de débito
+544,54,2024-08-21,Concluído,Pix
+545,24,2026-05-29,Concluído,Cartão de crédito
+546,107,2025-01-05,Concluído,Cartão de crédito
+547,164,2025-02-23,Concluído,Pix
+548,137,2024-11-30,Concluído,Cartão de crédito
+549,18,2025-03-08,Concluído,Cartão de crédito
+550,125,2025-06-08,Concluído,Cartão de crédito
+551,206,2025-06-09,Em processamento,Pix
+552,282,2026-06-06,Concluído,Cartão de crédito
+553,173,2025-07-20,Enviado,Cartão de crédito
+554,121,2026-03-31,Concluído,Cartão de débito
+555,293,2026-11-21,Cancelado,Cartão de crédito
+556,46,2025-01-09,Enviado,Cartão de crédito
+557,255,2024-08-07,Concluído,Cartão de crédito
+558,204,2024-07-16,Concluído,Cartão de crédito
+559,155,2025-06-06,Concluído,Cartão de débito
+560,256,2026-01-04,Concluído,Cartão de crédito
+561,37,2025-10-20,Concluído,Cartão de crédito
+562,112,2026-10-26,Concluído,Pix
+563,256,2026-08-12,Concluído,Boleto
+564,226,2025-06-19,Concluído,Cartão de crédito
+565,82,2025-10-22,Concluído,Cartão de crédito
+566,258,2025-04-13,Concluído,Pix
+567,156,2025-07-22,Concluído,Boleto
+568,68,2025-01-23,Concluído,Cartão de crédito
+569,113,2024-12-23,Concluído,Cartão de crédito
+570,180,2025-07-24,Concluído,Cartão de crédito
+571,1,2026-08-03,Concluído,Cartão de débito
+572,156,2024-03-29,Concluído,Cartão de débito
+573,199,2024-01-28,Concluído,Cartão de crédito
+574,29,2025-08-29,Concluído,Pix
+575,59,2024-03-11,Concluído,Pix
+576,219,2026-05-11,Concluído,Cartão de crédito
+577,123,2025-03-30,Concluído,Cartão de crédito
+578,202,2024-06-01,Concluído,Pix
+579,292,2026-04-08,Concluído,Boleto
+580,250,2024-06-19,Concluído,Pix
+581,192,2024-04-16,Concluído,Pix
+582,210,2025-02-17,Enviado,Pix
+583,47,2026-05-04,Em processamento,Cartão de crédito
+584,59,2024-04-26,Concluído,Boleto
+585,28,2024-09-12,Concluído,Cartão de crédito
+586,98,2024-09-08,Concluído,Pix
+587,209,2026-11-05,Concluído,Cartão de crédito
+588,97,2025-11-27,Concluído,Cartão de crédito
+589,227,2026-05-06,Concluído,Cartão de crédito
+590,130,2025-08-07,Concluído,Boleto
+591,143,2024-01-30,Concluído,Pix
+592,114,2025-12-11,Em processamento,Cartão de crédito
+593,273,2026-10-24,Concluído,Boleto
+594,246,2025-11-29,Concluído,Cartão de crédito
+595,135,2026-01-18,Concluído,Pix
+596,87,2025-04-10,Cancelado,Pix
+597,157,2024-11-07,Concluído,Cartão de crédito
+598,286,2024-12-23,Concluído,Pix
+599,6,2024-07-01,Concluído,Cartão de crédito
+600,146,2024-08-04,Concluído,Cartão de crédito
+601,106,2025-10-09,Enviado,Pix
+602,181,2025-10-03,Concluído,Cartão de crédito
+603,283,2024-05-05,Concluído,Pix
+604,89,2024-11-11,Concluído,Pix
+605,241,2025-09-02,Concluído,Pix
+606,49,2024-08-08,Concluído,Cartão de crédito
+607,243,2024-03-25,Concluído,Cartão de crédito
+608,206,2025-07-11,Concluído,Cartão de crédito
+609,51,2025-03-20,Concluído,Cartão de crédito
+610,289,2024-08-01,Concluído,Cartão de débito
+611,297,2026-11-01,Concluído,Cartão de crédito
+612,289,2024-12-05,Em processamento,Cartão de débito
+613,5,2026-09-02,Concluído,Cartão de débito
+614,112,2026-08-24,Concluído,Cartão de crédito
+615,102,2025-08-15,Concluído,Pix
+616,83,2025-10-03,Cancelado,Boleto
+617,153,2026-08-10,Concluído,Pix
+618,177,2026-09-18,Concluído,Pix
+619,189,2025-07-15,Cancelado,Cartão de débito
+620,236,2026-10-16,Concluído,Cartão de débito
+621,6,2025-02-04,Concluído,Cartão de crédito
+622,175,2025-12-15,Concluído,Cartão de crédito
+623,290,2025-09-21,Em processamento,Cartão de crédito
+624,238,2024-01-24,Enviado,Cartão de crédito
+625,120,2024-08-19,Concluído,Boleto
+626,245,2026-02-27,Concluído,Cartão de débito
+627,243,2024-06-10,Concluído,Boleto
+628,87,2024-04-26,Concluído,Cartão de crédito
+629,108,2025-10-26,Concluído,Cartão de crédito
+630,53,2025-05-24,Cancelado,Cartão de crédito
+631,65,2024-04-19,Concluído,Boleto
+632,78,2026-06-26,Concluído,Boleto
+633,165,2026-08-12,Concluído,Cartão de débito
+634,262,2026-02-02,Concluído,Boleto
+635,29,2026-06-27,Concluído,Pix
+636,248,2025-01-01,Concluído,Pix
+637,101,2024-11-09,Em processamento,Cartão de crédito
+638,57,2025-08-11,Concluído,Boleto
+639,279,2024-06-15,Concluído,Pix
+640,66,2025-11-23,Concluído,Boleto
+641,247,2026-06-19,Concluído,Cartão de crédito
+642,39,2025-07-28,Concluído,Cartão de crédito
+643,40,2024-07-23,Concluído,Pix
+644,173,2026-05-23,Concluído,Cartão de crédito
+645,96,2026-04-07,Concluído,Boleto
+646,75,2024-06-24,Concluído,Cartão de débito
+647,137,2024-10-07,Concluído,Pix
+648,270,2025-08-03,Enviado,Pix
+649,106,2025-05-05,Concluído,Pix
+650,150,2026-10-30,Concluído,Cartão de crédito
+651,52,2025-11-13,Concluído,Boleto
+652,285,2025-01-17,Concluído,Boleto
+653,296,2026-08-31,Concluído,Cartão de crédito
+654,81,2024-09-13,Concluído,Cartão de crédito
+655,7,2024-12-30,Concluído,Cartão de crédito
+656,190,2026-07-25,Concluído,Boleto
+657,175,2024-10-20,Concluído,Cartão de crédito
+658,144,2024-11-27,Enviado,Cartão de crédito
+659,240,2025-09-03,Concluído,Cartão de débito
+660,61,2026-01-14,Concluído,Boleto
+661,77,2025-07-25,Concluído,Cartão de débito
+662,35,2025-08-29,Concluído,Boleto
+663,13,2024-01-09,Concluído,Cartão de crédito
+664,87,2024-10-18,Concluído,Cartão de crédito
+665,92,2026-06-02,Concluído,Boleto
+666,109,2026-04-19,Concluído,Cartão de crédito
+667,95,2024-03-20,Em processamento,Cartão de crédito
+668,259,2026-11-28,Concluído,Cartão de crédito
+669,102,2026-08-22,Concluído,Boleto
+670,91,2026-04-24,Concluído,Cartão de crédito
+671,45,2025-01-02,Concluído,Boleto
+672,78,2026-03-14,Em processamento,Cartão de crédito
+673,111,2026-09-20,Concluído,Boleto
+674,236,2024-05-13,Enviado,Cartão de crédito
+675,94,2025-08-07,Concluído,Cartão de crédito
+676,240,2026-09-23,Concluído,Cartão de crédito
+677,118,2024-11-22,Concluído,Pix
+678,200,2024-02-14,Concluído,Cartão de crédito
+679,201,2024-12-06,Concluído,Boleto
+680,166,2024-04-22,Concluído,Pix
+681,58,2025-10-08,Concluído,Pix
+682,68,2026-01-14,Cancelado,Pix
+683,40,2026-04-18,Concluído,Boleto
+684,197,2025-09-02,Concluído,Cartão de crédito
+685,263,2026-09-16,Concluído,Cartão de crédito
+686,72,2025-01-28,Em processamento,Pix
+687,51,2025-09-15,Concluído,Boleto
+688,275,2025-08-10,Concluído,Cartão de crédito
+689,169,2024-09-17,Concluído,Cartão de crédito
+690,226,2026-06-30,Concluído,Cartão de crédito
+691,38,2026-01-09,Concluído,Cartão de crédito
+692,216,2026-01-30,Concluído,Cartão de crédito
+693,41,2024-11-04,Concluído,Cartão de crédito
+694,96,2024-07-14,Concluído,Pix
+695,243,2026-11-21,Concluído,Pix
+696,221,2024-03-09,Concluído,Boleto
+697,59,2026-10-28,Concluído,Cartão de crédito
+698,28,2024-08-31,Concluído,Cartão de crédito
+699,210,2026-01-04,Concluído,Boleto
+700,256,2025-12-13,Concluído,Boleto
+701,48,2026-03-24,Concluído,Cartão de crédito
+702,148,2024-11-14,Concluído,Cartão de crédito
+703,124,2025-01-22,Concluído,Pix
+704,215,2025-03-15,Concluído,Boleto
+705,161,2026-05-03,Concluído,Boleto
+706,261,2026-04-13,Em processamento,Pix
+707,246,2026-11-02,Concluído,Cartão de crédito
+708,72,2025-07-28,Concluído,Pix
+709,252,2024-07-07,Concluído,Pix
+710,220,2025-01-23,Em processamento,Cartão de crédito
+711,7,2025-11-04,Concluído,Cartão de crédito
+712,173,2024-10-02,Em processamento,Cartão de débito
+713,285,2025-09-23,Concluído,Cartão de crédito
+714,87,2025-10-21,Concluído,Pix
+715,257,2026-05-30,Concluído,Cartão de débito
+716,191,2025-05-17,Concluído,Pix
+717,294,2026-01-12,Enviado,Cartão de crédito
+718,270,2024-10-04,Concluído,Boleto
+719,62,2026-11-29,Concluído,Pix
+720,18,2026-04-19,Concluído,Cartão de crédito
+721,177,2024-12-11,Concluído,Cartão de crédito
+722,84,2025-06-04,Em processamento,Pix
+723,285,2024-02-05,Concluído,Cartão de crédito
+724,12,2024-12-14,Concluído,Pix
+725,10,2024-01-09,Concluído,Boleto
+726,82,2026-01-10,Concluído,Cartão de débito
+727,155,2024-03-17,Em processamento,Cartão de crédito
+728,58,2025-10-23,Concluído,Cartão de crédito
+729,166,2025-03-05,Concluído,Cartão de débito
+730,106,2024-07-14,Concluído,Cartão de crédito
+731,77,2025-10-24,Concluído,Boleto
+732,177,2025-10-17,Concluído,Cartão de crédito
+733,229,2026-11-11,Concluído,Pix
+734,117,2024-01-22,Enviado,Cartão de crédito
+735,33,2025-03-15,Enviado,Cartão de débito
+736,254,2024-03-20,Concluído,Cartão de crédito
+737,43,2026-09-13,Concluído,Pix
+738,208,2026-04-13,Cancelado,Cartão de crédito
+739,289,2026-08-18,Enviado,Cartão de crédito
+740,54,2025-02-16,Concluído,Pix
+741,227,2025-02-04,Concluído,Pix
+742,236,2026-10-03,Enviado,Cartão de crédito
+743,85,2026-04-22,Concluído,Cartão de crédito
+744,209,2024-09-08,Concluído,Cartão de crédito
+745,182,2024-02-29,Concluído,Cartão de crédito
+746,300,2026-07-14,Concluído,Cartão de crédito
+747,146,2024-05-16,Cancelado,Boleto
+748,76,2024-11-03,Concluído,Cartão de crédito
+749,9,2026-07-29,Concluído,Pix
+750,139,2025-03-21,Concluído,Cartão de crédito
+751,122,2026-07-13,Concluído,Cartão de crédito
+752,188,2024-11-26,Concluído,Cartão de crédito
+753,100,2024-07-07,Concluído,Cartão de crédito
+754,90,2025-08-24,Concluído,Pix
+755,157,2024-08-01,Cancelado,Cartão de crédito
+756,24,2024-09-26,Concluído,Pix
+757,270,2024-06-06,Concluído,Cartão de crédito
+758,61,2024-05-19,Concluído,Boleto
+759,121,2026-11-19,Concluído,Cartão de crédito
+760,11,2026-09-10,Concluído,Pix
+761,228,2024-08-27,Concluído,Cartão de débito
+762,98,2026-11-05,Enviado,Pix
+763,218,2024-12-22,Concluído,Cartão de débito
+764,285,2025-12-30,Cancelado,Pix
+765,1,2025-09-07,Concluído,Boleto
+766,280,2024-08-12,Concluído,Cartão de crédito
+767,5,2025-10-26,Cancelado,Pix
+768,262,2024-03-26,Concluído,Cartão de crédito
+769,159,2026-02-04,Concluído,Cartão de débito
+770,30,2024-07-05,Concluído,Boleto
+771,237,2024-01-29,Concluído,Cartão de crédito
+772,167,2025-04-23,Concluído,Cartão de crédito
+773,238,2024-09-15,Concluído,Pix
+774,248,2026-02-05,Concluído,Cartão de crédito
+775,61,2026-10-31,Concluído,Pix
+776,49,2026-09-12,Concluído,Pix
+777,193,2024-04-10,Em processamento,Pix
+778,111,2025-07-02,Concluído,Cartão de crédito
+779,125,2025-03-22,Cancelado,Pix
+780,125,2026-02-08,Concluído,Cartão de crédito
+781,86,2024-12-05,Concluído,Boleto
+782,27,2026-08-22,Concluído,Cartão de crédito
+783,292,2024-10-20,Concluído,Pix
+784,268,2025-10-14,Concluído,Pix
+785,24,2025-02-24,Concluído,Boleto
+786,178,2024-12-23,Concluído,Cartão de crédito
+787,173,2024-05-12,Enviado,Cartão de crédito
+788,58,2026-05-19,Em processamento,Boleto
+789,133,2025-09-14,Concluído,Cartão de crédito
+790,152,2024-09-29,Concluído,Boleto
+791,272,2026-02-19,Em processamento,Cartão de crédito
+792,138,2025-12-25,Concluído,Cartão de débito
+793,110,2025-08-07,Enviado,Cartão de crédito
+794,163,2024-12-22,Concluído,Boleto
+795,51,2024-08-20,Enviado,Cartão de crédito
+796,16,2025-06-02,Concluído,Cartão de crédito
+797,82,2026-07-16,Enviado,Pix
+798,128,2026-03-16,Concluído,Pix
+799,141,2025-02-15,Enviado,Cartão de crédito
+800,248,2024-08-05,Concluído,Pix
+801,51,2025-05-05,Concluído,Cartão de crédito
+802,211,2024-09-01,Concluído,Cartão de crédito
+803,267,2025-07-29,Concluído,Cartão de crédito
+804,173,2024-04-10,Concluído,Cartão de crédito
+805,160,2025-09-04,Enviado,Pix
+806,83,2025-06-11,Concluído,Cartão de crédito
+807,254,2025-11-07,Concluído,Cartão de crédito
+808,271,2026-06-01,Em processamento,Cartão de crédito
+809,49,2026-05-16,Concluído,Boleto
+810,2,2025-06-27,Concluído,Pix
+811,159,2024-04-28,Concluído,Pix
+812,125,2026-04-29,Concluído,Pix
+813,4,2026-01-26,Cancelado,Boleto
+814,240,2024-08-14,Concluído,Boleto
+815,146,2026-09-23,Concluído,Cartão de crédito
+816,16,2026-02-22,Enviado,Pix
+817,131,2025-10-06,Concluído,Pix
+818,297,2026-03-26,Concluído,Cartão de crédito
+819,189,2026-09-15,Concluído,Boleto
+820,218,2026-05-26,Concluído,Cartão de débito
+821,10,2026-07-25,Concluído,Cartão de crédito
+822,21,2025-06-15,Concluído,Pix
+823,14,2024-02-12,Em processamento,Cartão de crédito
+824,143,2024-08-28,Concluído,Boleto
+825,290,2026-11-13,Concluído,Cartão de crédito
+826,235,2025-11-29,Concluído,Cartão de crédito
+827,55,2024-10-15,Enviado,Cartão de crédito
+828,246,2025-01-01,Concluído,Cartão de débito
+829,106,2024-09-25,Concluído,Cartão de débito
+830,267,2025-06-05,Concluído,Pix
+831,242,2025-07-27,Em processamento,Cartão de crédito
+832,179,2024-08-23,Concluído,Cartão de débito
+833,46,2024-03-20,Concluído,Pix
+834,38,2025-07-17,Concluído,Cartão de crédito
+835,30,2025-09-24,Concluído,Cartão de crédito
+836,230,2024-03-11,Em processamento,Pix
+837,94,2025-09-04,Concluído,Boleto
+838,200,2025-07-18,Concluído,Boleto
+839,131,2025-02-03,Concluído,Boleto
+840,233,2026-03-10,Concluído,Boleto
+841,153,2025-01-05,Concluído,Cartão de crédito
+842,127,2025-12-08,Concluído,Cartão de débito
+843,122,2024-03-26,Concluído,Pix
+844,200,2024-12-16,Concluído,Cartão de crédito
+845,68,2025-08-24,Concluído,Cartão de crédito
+846,47,2026-08-15,Concluído,Cartão de crédito
+847,190,2026-08-12,Concluído,Cartão de crédito
+848,216,2024-12-16,Concluído,Pix
+849,103,2024-02-28,Concluído,Cartão de crédito
+850,298,2026-08-21,Concluído,Cartão de crédito
+851,225,2025-11-16,Concluído,Cartão de crédito
+852,263,2025-01-26,Em processamento,Pix
+853,68,2024-06-27,Concluído,Cartão de crédito
+854,19,2025-01-07,Cancelado,Pix
+855,297,2026-10-10,Concluído,Cartão de crédito
+856,91,2024-06-24,Concluído,Cartão de crédito
+857,293,2025-05-05,Concluído,Cartão de débito
+858,26,2025-08-04,Concluído,Boleto
+859,281,2024-08-27,Concluído,Cartão de crédito
+860,227,2025-10-17,Concluído,Pix
+861,126,2026-02-18,Concluído,Pix
+862,23,2026-04-13,Enviado,Pix
+863,79,2025-10-14,Concluído,Pix
+864,169,2025-11-12,Concluído,Boleto
+865,48,2025-07-13,Concluído,Cartão de débito
+866,36,2025-12-21,Concluído,Cartão de crédito
+867,15,2026-11-15,Concluído,Cartão de débito
+868,7,2025-03-03,Concluído,Pix
+869,272,2025-05-30,Concluído,Boleto
+870,20,2026-06-29,Concluído,Cartão de débito
+871,76,2026-06-14,Concluído,Cartão de débito
+872,263,2024-01-03,Concluído,Cartão de crédito
+873,206,2024-04-02,Enviado,Cartão de crédito
+874,227,2024-08-20,Concluído,Pix
+875,29,2025-07-25,Concluído,Cartão de débito
+876,265,2025-02-13,Concluído,Cartão de crédito
+877,239,2024-11-02,Enviado,Cartão de crédito
+878,247,2025-03-08,Concluído,Pix
+879,156,2026-10-06,Concluído,Pix
+880,192,2026-02-28,Em processamento,Cartão de crédito
+881,115,2025-03-28,Concluído,Cartão de crédito
+882,8,2025-11-17,Concluído,Pix
+883,293,2024-03-13,Concluído,Cartão de crédito
+884,38,2024-09-21,Concluído,Pix
+885,66,2025-04-24,Concluído,Cartão de crédito
+886,30,2026-08-31,Concluído,Boleto
+887,159,2024-06-24,Cancelado,Boleto
+888,38,2025-09-17,Concluído,Pix
+889,89,2024-07-20,Concluído,Cartão de crédito
+890,149,2026-10-07,Concluído,Cartão de crédito
+891,128,2026-09-26,Concluído,Cartão de crédito
+892,283,2026-02-17,Concluído,Pix
+893,293,2026-02-08,Concluído,Cartão de débito
+894,228,2026-04-26,Concluído,Pix
+895,284,2026-10-25,Cancelado,Cartão de crédito
+896,234,2025-06-01,Enviado,Cartão de crédito
+897,202,2024-09-12,Concluído,Cartão de crédito
+898,106,2024-02-07,Enviado,Cartão de crédito
+899,226,2025-04-21,Concluído,Cartão de crédito
+900,212,2026-05-23,Cancelado,Pix
+901,56,2025-07-09,Concluído,Pix
+902,191,2026-11-03,Cancelado,Cartão de crédito
+903,254,2026-09-01,Concluído,Cartão de crédito
+904,42,2026-02-12,Concluído,Cartão de crédito
+905,233,2025-04-02,Concluído,Pix
+906,118,2025-06-06,Enviado,Pix
+907,233,2025-08-23,Enviado,Pix
+908,90,2026-09-26,Em processamento,Pix
+909,93,2024-05-25,Concluído,Pix
+910,146,2026-11-14,Enviado,Pix
+911,283,2026-08-10,Concluído,Boleto
+912,150,2025-05-09,Concluído,Pix
+913,87,2024-10-09,Enviado,Pix
+914,50,2024-11-17,Concluído,Boleto
+915,287,2026-06-01,Enviado,Pix
+916,261,2026-06-17,Concluído,Pix
+917,168,2024-04-20,Concluído,Pix
+918,254,2025-01-05,Concluído,Pix
+919,240,2026-04-20,Concluído,Pix
+920,24,2024-04-22,Concluído,Cartão de crédito
+921,172,2025-06-11,Concluído,Cartão de crédito
+922,246,2025-04-30,Concluído,Cartão de crédito
+923,248,2026-06-26,Concluído,Cartão de débito
+924,92,2025-07-13,Concluído,Cartão de crédito
+925,180,2025-01-14,Concluído,Pix
+926,252,2026-01-05,Concluído,Pix
+927,161,2025-10-11,Concluído,Cartão de crédito
+928,208,2025-11-03,Concluído,Cartão de crédito
+929,213,2025-06-24,Concluído,Pix
+930,178,2024-07-16,Concluído,Boleto
+931,148,2026-01-16,Concluído,Pix
+932,205,2024-09-04,Concluído,Cartão de débito
+933,186,2026-09-23,Concluído,Cartão de crédito
+934,209,2026-05-04,Concluído,Cartão de crédito
+935,125,2026-08-03,Em processamento,Cartão de crédito
+936,266,2026-05-13,Concluído,Cartão de crédito
+937,37,2025-09-11,Em processamento,Boleto
+938,245,2025-04-20,Concluído,Pix
+939,207,2025-02-25,Cancelado,Boleto
+940,70,2025-10-14,Concluído,Boleto
+941,72,2024-09-03,Concluído,Cartão de crédito
+942,285,2024-01-27,Concluído,Cartão de débito
+943,186,2025-04-07,Concluído,Boleto
+944,55,2024-11-04,Concluído,Pix
+945,278,2024-05-08,Concluído,Cartão de crédito
+946,246,2024-07-25,Concluído,Cartão de débito
+947,232,2024-10-08,Concluído,Boleto
+948,101,2024-02-16,Concluído,Pix
+949,152,2025-08-09,Concluído,Pix
+950,6,2024-03-29,Concluído,Pix
+951,292,2024-02-01,Concluído,Cartão de crédito
+952,23,2024-03-15,Concluído,Cartão de crédito
+953,169,2025-10-30,Concluído,Pix
+954,237,2025-06-05,Enviado,Cartão de crédito
+955,223,2026-09-07,Concluído,Pix
+956,43,2024-07-28,Concluído,Boleto
+957,287,2025-11-11,Concluído,Boleto
+958,35,2025-09-20,Concluído,Pix
+959,66,2025-05-12,Em processamento,Pix
+960,19,2025-09-19,Concluído,Boleto
+961,22,2026-07-24,Concluído,Boleto
+962,144,2024-12-26,Concluído,Cartão de crédito
+963,178,2024-08-13,Concluído,Boleto
+964,28,2025-07-22,Concluído,Pix
+965,220,2024-09-17,Concluído,Cartão de crédito
+966,54,2024-01-31,Concluído,Boleto
+967,34,2025-11-29,Concluído,Pix
+968,18,2025-02-20,Concluído,Pix
+969,171,2025-03-20,Concluído,Pix
+970,209,2025-12-05,Concluído,Cartão de crédito
+971,293,2026-01-31,Concluído,Cartão de crédito
+972,296,2024-12-08,Concluído,Pix
+973,144,2025-12-27,Concluído,Pix
+974,270,2024-12-04,Concluído,Cartão de crédito
+975,84,2026-09-29,Concluído,Cartão de crédito
+976,31,2024-09-06,Concluído,Cartão de crédito
+977,249,2024-01-27,Em processamento,Cartão de crédito
+978,262,2024-05-19,Concluído,Pix
+979,261,2025-10-28,Concluído,Cartão de crédito
+980,65,2026-09-07,Concluído,Cartão de crédito
+981,205,2024-08-19,Concluído,Cartão de crédito
+982,30,2024-10-19,Concluído,Pix
+983,138,2024-01-29,Concluído,Pix
+984,112,2024-10-24,Cancelado,Cartão de débito
+985,112,2025-12-11,Concluído,Boleto
+986,299,2026-11-06,Concluído,Pix
+987,31,2024-03-30,Concluído,Cartão de crédito
+988,280,2026-11-29,Concluído,Cartão de crédito
+989,288,2024-10-30,Concluído,Cartão de crédito
+990,163,2025-10-27,Concluído,Pix
+991,224,2025-02-10,Concluído,Boleto
+992,259,2024-12-02,Concluído,Boleto
+993,264,2024-09-30,Cancelado,Boleto
+994,43,2025-03-05,Concluído,Cartão de crédito
+995,194,2025-09-15,Concluído,Cartão de crédito
+996,35,2025-10-29,Enviado,Pix
+997,54,2025-08-16,Concluído,Cartão de crédito
+998,82,2024-06-16,Concluído,Pix
+999,170,2024-01-16,Concluído,Pix
+1000,282,2025-05-20,Concluído,Cartão de crédito
+1001,272,2025-06-17,Em processamento,Pix
+1002,150,2024-05-27,Concluído,Cartão de crédito
+1003,68,2026-07-08,Em processamento,Cartão de crédito
+1004,128,2025-06-16,Concluído,Boleto
+1005,190,2024-03-30,Concluído,Cartão de crédito
+1006,21,2024-10-29,Concluído,Cartão de crédito
+1007,107,2025-07-17,Concluído,Cartão de débito
+1008,54,2025-06-25,Em processamento,Cartão de crédito
+1009,74,2025-04-14,Concluído,Cartão de crédito
+1010,53,2026-07-05,Concluído,Boleto
+1011,97,2026-06-29,Concluído,Pix
+1012,36,2026-01-20,Concluído,Pix
+1013,25,2026-04-24,Concluído,Pix
+1014,68,2025-03-12,Concluído,Cartão de crédito
+1015,97,2024-04-11,Concluído,Cartão de débito
+1016,133,2026-02-13,Concluído,Cartão de crédito
+1017,217,2024-09-24,Concluído,Cartão de crédito
+1018,249,2026-07-17,Cancelado,Cartão de débito
+1019,38,2026-05-03,Enviado,Pix
+1020,182,2026-09-30,Concluído,Pix
+1021,250,2026-11-03,Concluído,Cartão de crédito
+1022,256,2025-06-22,Concluído,Boleto
+1023,10,2024-08-25,Concluído,Cartão de crédito
+1024,251,2025-09-16,Concluído,Boleto
+1025,2,2025-02-18,Concluído,Cartão de crédito
+1026,24,2024-02-16,Concluído,Pix
+1027,26,2026-08-03,Enviado,Pix
+1028,107,2024-03-19,Concluído,Cartão de crédito
+1029,136,2026-01-30,Concluído,Pix
+1030,83,2025-02-18,Concluído,Cartão de crédito
+1031,130,2025-09-06,Concluído,Cartão de débito
+1032,202,2025-04-05,Concluído,Cartão de débito
+1033,46,2024-04-05,Concluído,Boleto
+1034,255,2026-02-02,Enviado,Cartão de crédito
+1035,187,2024-06-22,Concluído,Pix
+1036,261,2026-10-24,Concluído,Cartão de crédito
+1037,26,2026-03-07,Concluído,Pix
+1038,67,2026-10-21,Concluído,Cartão de crédito
+1039,228,2026-08-04,Concluído,Pix
+1040,57,2024-10-06,Concluído,Boleto
+1041,300,2025-12-23,Concluído,Cartão de crédito
+1042,104,2026-07-27,Concluído,Cartão de crédito
+1043,182,2026-05-21,Concluído,Cartão de crédito
+1044,30,2024-11-05,Concluído,Boleto
+1045,9,2026-10-23,Concluído,Cartão de crédito
+1046,119,2026-01-18,Concluído,Pix
+1047,234,2024-10-28,Concluído,Cartão de débito
+1048,180,2025-01-02,Concluído,Pix
+1049,52,2024-04-01,Concluído,Cartão de crédito
+1050,114,2026-06-01,Concluído,Cartão de crédito
+1051,30,2026-11-15,Concluído,Pix
+1052,229,2024-07-02,Enviado,Pix
+1053,197,2024-12-01,Concluído,Cartão de crédito
+1054,272,2026-04-13,Concluído,Cartão de crédito
+1055,162,2025-04-12,Concluído,Cartão de crédito
+1056,75,2025-06-17,Concluído,Pix
+1057,17,2025-03-28,Concluído,Cartão de crédito
+1058,219,2025-02-28,Cancelado,Pix
+1059,78,2025-02-28,Enviado,Pix
+1060,30,2026-01-05,Concluído,Boleto
+1061,75,2026-06-06,Concluído,Boleto
+1062,134,2026-05-09,Concluído,Pix
+1063,222,2025-02-13,Concluído,Cartão de crédito
+1064,177,2024-11-30,Em processamento,Pix
+1065,262,2025-01-26,Concluído,Boleto
+1066,39,2026-08-16,Concluído,Cartão de crédito
+1067,189,2024-10-30,Em processamento,Pix
+1068,193,2026-03-01,Cancelado,Pix
+1069,247,2025-09-24,Concluído,Cartão de crédito
+1070,86,2024-06-14,Concluído,Cartão de crédito
+1071,212,2025-01-24,Concluído,Cartão de crédito
+1072,203,2025-05-26,Concluído,Cartão de crédito
+1073,234,2026-04-08,Concluído,Pix
+1074,199,2024-09-10,Concluído,Pix
+1075,227,2024-02-14,Cancelado,Cartão de crédito
+1076,190,2024-06-28,Concluído,Cartão de débito
+1077,32,2024-06-25,Concluído,Cartão de crédito
+1078,215,2025-11-04,Em processamento,Boleto
+1079,132,2024-06-18,Enviado,Pix
+1080,197,2024-01-21,Enviado,Boleto
+1081,120,2025-05-15,Concluído,Cartão de crédito
+1082,167,2026-09-23,Concluído,Cartão de crédito
+1083,242,2026-06-06,Concluído,Cartão de crédito
+1084,166,2026-08-05,Concluído,Pix
+1085,277,2026-10-05,Enviado,Pix
+1086,284,2024-11-22,Concluído,Boleto
+1087,106,2026-09-06,Concluído,Boleto
+1088,182,2024-01-07,Cancelado,Cartão de crédito
+1089,102,2025-03-13,Concluído,Pix
+1090,187,2026-03-23,Concluído,Cartão de crédito
+1091,33,2024-04-12,Concluído,Pix
+1092,95,2024-04-14,Enviado,Cartão de débito
+1093,15,2024-09-14,Concluído,Boleto
+1094,198,2026-07-08,Concluído,Cartão de débito
+1095,165,2024-10-17,Enviado,Pix
+1096,13,2026-11-28,Em processamento,Cartão de crédito
+1097,251,2025-11-18,Concluído,Pix
+1098,87,2024-02-05,Concluído,Cartão de crédito
+1099,194,2025-07-07,Concluído,Cartão de crédito
+1100,22,2026-04-01,Concluído,Cartão de crédito
+1101,145,2026-04-10,Enviado,Boleto
+1102,210,2025-03-27,Concluído,Cartão de débito
+1103,34,2026-02-11,Concluído,Cartão de crédito
+1104,125,2026-11-27,Concluído,Pix
+1105,149,2025-12-26,Concluído,Cartão de crédito
+1106,251,2024-03-21,Concluído,Pix
+1107,4,2025-04-04,Concluído,Cartão de crédito
+1108,291,2025-07-09,Concluído,Boleto
+1109,111,2025-02-24,Em processamento,Cartão de crédito
+1110,188,2024-04-20,Concluído,Pix
+1111,212,2025-05-28,Concluído,Pix
+1112,208,2024-04-30,Concluído,Cartão de crédito
+1113,276,2024-10-20,Concluído,Pix
+1114,229,2025-02-06,Concluído,Cartão de débito
+1115,176,2024-08-08,Concluído,Cartão de débito
+1116,93,2026-09-16,Concluído,Cartão de crédito
+1117,74,2024-01-28,Concluído,Cartão de crédito
+1118,160,2025-03-18,Em processamento,Boleto
+1119,95,2025-05-21,Concluído,Cartão de crédito
+1120,1,2025-06-05,Concluído,Boleto
+1121,133,2025-09-01,Concluído,Cartão de crédito
+1122,258,2024-05-30,Cancelado,Cartão de crédito
+1123,133,2026-03-25,Concluído,Cartão de crédito
+1124,216,2024-11-22,Concluído,Cartão de débito
+1125,105,2024-12-23,Concluído,Cartão de crédito
+1126,289,2024-05-21,Concluído,Cartão de débito
+1127,60,2024-03-10,Concluído,Boleto
+1128,8,2026-09-11,Concluído,Pix
+1129,250,2025-04-20,Concluído,Cartão de crédito
+1130,281,2024-08-11,Concluído,Boleto
+1131,113,2025-08-19,Enviado,Cartão de crédito
+1132,110,2026-02-01,Enviado,Pix
+1133,119,2025-10-18,Concluído,Boleto
+1134,134,2025-11-17,Concluído,Pix
+1135,281,2025-04-13,Concluído,Cartão de débito
+1136,58,2025-05-31,Enviado,Cartão de crédito
+1137,212,2025-08-16,Concluído,Cartão de crédito
+1138,296,2025-08-13,Concluído,Boleto
+1139,41,2025-05-30,Concluído,Cartão de crédito
+1140,195,2026-01-31,Concluído,Pix
+1141,19,2026-10-29,Concluído,Boleto
+1142,122,2026-10-03,Concluído,Cartão de crédito
+1143,279,2024-04-02,Concluído,Cartão de crédito
+1144,156,2025-11-12,Concluído,Cartão de débito
+1145,27,2026-03-15,Concluído,Pix
+1146,95,2024-06-16,Concluído,Boleto
+1147,104,2025-01-16,Concluído,Boleto
+1148,174,2025-01-03,Concluído,Boleto
+1149,288,2025-07-16,Cancelado,Cartão de crédito
+1150,98,2026-09-24,Concluído,Pix
+1151,216,2024-12-16,Concluído,Pix
+1152,207,2025-05-25,Concluído,Pix
+1153,96,2026-01-30,Concluído,Pix
+1154,62,2025-09-08,Concluído,Pix
+1155,249,2024-07-27,Cancelado,Cartão de débito
+1156,71,2024-04-07,Cancelado,Pix
+1157,74,2025-12-27,Concluído,Boleto
+1158,287,2025-07-20,Concluído,Boleto
+1159,287,2025-03-19,Concluído,Pix
+1160,162,2024-03-15,Concluído,Cartão de crédito
+1161,210,2025-04-14,Concluído,Pix
+1162,167,2025-12-04,Concluído,Pix
+1163,20,2026-03-29,Concluído,Cartão de crédito
+1164,40,2024-08-02,Concluído,Cartão de crédito
+1165,40,2026-08-06,Concluído,Cartão de crédito
+1166,85,2025-04-21,Concluído,Boleto
+1167,134,2024-08-11,Concluído,Cartão de crédito
+1168,2,2025-10-04,Concluído,Pix
+1169,100,2024-05-17,Concluído,Pix
+1170,17,2026-01-23,Concluído,Cartão de crédito
+1171,33,2025-02-07,Concluído,Cartão de crédito
+1172,220,2025-01-07,Em processamento,Cartão de crédito
+1173,16,2026-01-19,Enviado,Boleto
+1174,29,2025-06-01,Concluído,Pix
+1175,204,2026-09-30,Concluído,Pix
+1176,264,2026-02-09,Concluído,Cartão de crédito
+1177,45,2026-03-20,Concluído,Pix
+1178,181,2025-10-04,Concluído,Cartão de crédito
+1179,182,2025-08-10,Concluído,Cartão de crédito
+1180,39,2026-07-14,Concluído,Pix
+1181,85,2026-11-06,Concluído,Boleto
+1182,117,2026-10-29,Concluído,Pix
+1183,285,2024-11-25,Concluído,Cartão de crédito
+1184,231,2025-07-09,Concluído,Cartão de crédito
+1185,262,2025-04-10,Cancelado,Pix
+1186,114,2024-02-05,Concluído,Cartão de débito
+1187,203,2026-09-18,Concluído,Pix
+1188,293,2026-11-07,Concluído,Cartão de crédito
+1189,17,2025-12-29,Cancelado,Pix
+1190,223,2026-07-26,Em processamento,Cartão de crédito
+1191,290,2025-12-24,Concluído,Cartão de crédito
+1192,227,2025-12-02,Enviado,Cartão de crédito
+1193,37,2025-05-01,Concluído,Pix
+1194,263,2024-02-02,Concluído,Boleto
+1195,62,2024-12-28,Enviado,Cartão de crédito
+1196,137,2025-08-28,Em processamento,Cartão de crédito
+1197,35,2026-11-21,Concluído,Cartão de débito
+1198,175,2026-03-19,Concluído,Boleto
+1199,27,2026-09-06,Concluído,Pix
+1200,5,2026-06-15,Concluído,Boleto
+1201,64,2026-01-14,Concluído,Cartão de crédito
+1202,45,2026-09-14,Cancelado,Cartão de débito
+1203,169,2026-07-23,Concluído,Cartão de débito
+1204,242,2026-09-06,Cancelado,Cartão de crédito
+1205,237,2024-08-21,Concluído,Cartão de crédito
+1206,146,2026-02-04,Concluído,Cartão de débito
+1207,185,2025-09-05,Cancelado,Cartão de débito
+1208,299,2025-06-25,Concluído,Cartão de crédito
+1209,218,2024-10-13,Concluído,Pix
+1210,255,2026-01-13,Concluído,Cartão de crédito
+1211,124,2025-08-04,Concluído,Pix
+1212,214,2025-10-12,Concluído,Pix
+1213,122,2024-06-05,Concluído,Cartão de crédito
+1214,22,2024-04-17,Em processamento,Boleto
+1215,247,2026-05-17,Concluído,Cartão de crédito
+1216,290,2024-03-05,Concluído,Cartão de crédito
+1217,11,2025-07-23,Enviado,Cartão de débito
+1218,27,2024-01-08,Concluído,Pix
+1219,214,2024-10-07,Concluído,Boleto
+1220,210,2024-04-17,Concluído,Cartão de crédito
+1221,278,2026-04-18,Concluído,Boleto
+1222,10,2026-08-29,Concluído,Pix
+1223,147,2025-05-11,Concluído,Cartão de débito
+1224,276,2026-01-03,Concluído,Cartão de crédito
+1225,113,2024-03-12,Enviado,Pix
+1226,85,2024-11-20,Concluído,Pix
+1227,138,2024-10-21,Concluído,Cartão de crédito
+1228,194,2026-06-24,Enviado,Pix
+1229,170,2024-10-12,Concluído,Pix
+1230,294,2026-02-04,Concluído,Pix
+1231,170,2024-04-15,Concluído,Cartão de crédito
+1232,99,2024-10-18,Concluído,Boleto
+1233,83,2024-07-13,Concluído,Cartão de crédito
+1234,232,2025-09-06,Concluído,Cartão de crédito
+1235,267,2025-03-12,Em processamento,Cartão de débito
+1236,43,2024-08-15,Concluído,Pix
+1237,92,2026-11-15,Em processamento,Boleto
+1238,139,2026-08-03,Concluído,Boleto
+1239,161,2025-05-27,Concluído,Boleto
+1240,119,2024-05-09,Concluído,Pix
+1241,31,2026-06-03,Em processamento,Cartão de crédito
+1242,152,2025-07-02,Concluído,Pix
+1243,125,2024-11-09,Concluído,Cartão de débito
+1244,104,2024-10-26,Concluído,Cartão de crédito
+1245,20,2025-05-19,Concluído,Cartão de débito
+1246,134,2025-04-15,Enviado,Cartão de crédito
+1247,140,2025-03-02,Concluído,Boleto
+1248,244,2024-11-22,Concluído,Cartão de débito
+1249,78,2025-08-10,Enviado,Boleto
+1250,85,2024-03-19,Concluído,Pix
+1251,252,2025-02-19,Em processamento,Boleto
+1252,51,2026-11-16,Concluído,Boleto
+1253,20,2025-01-26,Concluído,Cartão de crédito
+1254,71,2026-09-22,Concluído,Cartão de débito
+1255,159,2026-08-23,Concluído,Cartão de crédito
+1256,79,2026-08-03,Concluído,Cartão de débito
+1257,271,2026-02-15,Concluído,Cartão de débito
+1258,47,2026-09-05,Enviado,Cartão de crédito
+1259,175,2026-03-29,Concluído,Cartão de crédito
+1260,164,2025-11-02,Concluído,Pix
+1261,141,2026-09-19,Concluído,Pix
+1262,150,2024-03-16,Concluído,Cartão de crédito
+1263,20,2025-09-08,Concluído,Cartão de crédito
+1264,181,2024-12-17,Concluído,Cartão de débito
+1265,228,2026-01-01,Concluído,Cartão de débito
+1266,189,2026-08-25,Enviado,Pix
+1267,138,2024-04-07,Enviado,Cartão de crédito
+1268,297,2024-06-23,Concluído,Boleto
+1269,24,2024-01-07,Concluído,Cartão de crédito
+1270,167,2025-11-18,Concluído,Cartão de crédito
+1271,14,2026-06-29,Concluído,Cartão de débito
+1272,102,2025-04-17,Concluído,Pix
+1273,231,2024-04-25,Concluído,Cartão de débito
+1274,80,2026-07-02,Concluído,Pix
+1275,232,2026-08-10,Concluído,Cartão de crédito
+1276,96,2024-07-25,Enviado,Boleto
+1277,167,2024-10-02,Concluído,Pix
+1278,171,2025-03-20,Enviado,Cartão de crédito
+1279,169,2024-07-24,Concluído,Pix
+1280,26,2025-05-17,Concluído,Cartão de débito
+1281,91,2025-05-31,Cancelado,Cartão de crédito
+1282,126,2024-10-14,Concluído,Pix
+1283,140,2025-01-25,Concluído,Cartão de crédito
+1284,273,2026-03-10,Concluído,Boleto
+1285,209,2025-04-10,Concluído,Cartão de crédito
+1286,150,2024-10-06,Concluído,Cartão de crédito
+1287,126,2025-06-02,Concluído,Cartão de crédito
+1288,198,2024-08-16,Concluído,Pix
+1289,237,2025-04-06,Enviado,Boleto
+1290,280,2024-10-04,Cancelado,Cartão de crédito
+1291,67,2024-08-03,Concluído,Cartão de crédito
+1292,226,2024-11-17,Concluído,Cartão de crédito
+1293,215,2025-03-19,Concluído,Cartão de crédito
+1294,27,2024-11-13,Concluído,Cartão de crédito
+1295,158,2024-06-16,Concluído,Cartão de crédito
+1296,24,2026-08-02,Cancelado,Cartão de crédito
+1297,170,2024-08-18,Cancelado,Cartão de crédito
+1298,58,2026-06-25,Concluído,Cartão de crédito
+1299,136,2026-01-26,Concluído,Pix
+1300,5,2026-03-18,Concluído,Cartão de débito
+1301,166,2026-02-17,Concluído,Cartão de crédito
+1302,142,2024-07-28,Concluído,Pix
+1303,136,2025-11-26,Concluído,Pix
+1304,159,2025-01-13,Concluído,Cartão de crédito
+1305,278,2024-01-17,Cancelado,Boleto
+1306,136,2025-09-03,Enviado,Cartão de crédito
+1307,35,2026-04-10,Concluído,Pix
+1308,83,2025-03-29,Concluído,Boleto
+1309,114,2025-01-19,Concluído,Pix
+1310,169,2025-09-27,Concluído,Boleto
+1311,156,2025-02-21,Cancelado,Boleto
+1312,261,2024-09-06,Concluído,Pix
+1313,69,2026-02-20,Concluído,Cartão de crédito
+1314,128,2024-02-06,Concluído,Cartão de débito
+1315,148,2024-01-12,Concluído,Cartão de crédito
+1316,250,2026-05-06,Concluído,Cartão de crédito
+1317,195,2024-09-26,Em processamento,Cartão de crédito
+1318,212,2025-05-10,Cancelado,Pix
+1319,175,2024-05-30,Concluído,Cartão de débito
+1320,167,2026-08-26,Concluído,Pix
+1321,52,2025-07-25,Concluído,Pix
+1322,189,2026-09-23,Em processamento,Boleto
+1323,267,2026-07-28,Concluído,Boleto
+1324,266,2024-12-28,Concluído,Pix
+1325,82,2024-01-09,Concluído,Cartão de crédito
+1326,225,2024-10-04,Concluído,Cartão de crédito
+1327,130,2024-05-05,Concluído,Pix
+1328,160,2026-03-13,Concluído,Boleto
+1329,186,2024-04-23,Concluído,Boleto
+1330,190,2025-08-28,Concluído,Cartão de crédito
+1331,245,2025-01-06,Concluído,Cartão de débito
+1332,39,2026-08-22,Concluído,Cartão de crédito
+1333,236,2026-06-23,Concluído,Boleto
+1334,211,2024-01-27,Enviado,Cartão de crédito
+1335,92,2025-10-12,Concluído,Cartão de débito
+1336,264,2024-07-29,Concluído,Cartão de crédito
+1337,210,2025-04-05,Concluído,Cartão de crédito
+1338,146,2025-06-23,Concluído,Pix
+1339,18,2025-07-16,Concluído,Pix
+1340,265,2025-12-31,Concluído,Cartão de crédito
+1341,39,2024-03-25,Concluído,Pix
+1342,29,2026-03-08,Concluído,Cartão de crédito
+1343,288,2026-10-01,Concluído,Boleto
+1344,185,2026-08-02,Concluído,Pix
+1345,217,2024-08-07,Concluído,Pix
+1346,229,2026-05-07,Em processamento,Cartão de débito
+1347,111,2025-10-22,Concluído,Cartão de crédito
+1348,129,2025-11-12,Concluído,Pix
+1349,210,2026-11-03,Cancelado,Boleto
+1350,267,2025-06-11,Concluído,Boleto
+1351,74,2025-03-25,Em processamento,Cartão de crédito
+1352,116,2026-02-16,Cancelado,Cartão de crédito
+1353,43,2025-04-15,Concluído,Cartão de crédito
+1354,37,2025-04-23,Concluído,Pix
+1355,107,2024-09-09,Concluído,Boleto
+1356,3,2024-08-29,Concluído,Pix
+1357,55,2024-11-04,Enviado,Cartão de crédito
+1358,269,2024-12-16,Concluído,Pix
+1359,238,2026-11-26,Cancelado,Boleto
+1360,208,2026-06-03,Concluído,Boleto
+1361,247,2026-05-09,Concluído,Pix
+1362,94,2024-01-26,Concluído,Cartão de débito
+1363,118,2026-05-24,Enviado,Boleto
+1364,232,2025-01-03,Concluído,Cartão de crédito
+1365,50,2025-02-24,Em processamento,Cartão de crédito
+1366,29,2025-06-03,Concluído,Cartão de crédito
+1367,224,2024-02-09,Concluído,Boleto
+1368,17,2025-09-12,Concluído,Cartão de crédito
+1369,291,2024-09-05,Concluído,Cartão de crédito
+1370,108,2025-11-20,Concluído,Boleto
+1371,72,2025-02-13,Concluído,Pix
+1372,132,2024-04-03,Concluído,Cartão de débito
+1373,152,2026-09-02,Concluído,Cartão de crédito
+1374,257,2025-05-15,Concluído,Pix
+1375,30,2026-05-06,Concluído,Cartão de débito
+1376,132,2025-09-28,Concluído,Pix
+1377,76,2025-02-06,Concluído,Cartão de crédito
+1378,296,2026-10-18,Concluído,Pix
+1379,132,2025-05-06,Enviado,Pix
+1380,36,2025-06-01,Concluído,Cartão de crédito
+1381,79,2024-01-20,Concluído,Pix
+1382,190,2025-11-07,Concluído,Boleto
+1383,129,2025-08-28,Concluído,Boleto
+1384,172,2024-08-30,Concluído,Cartão de débito
+1385,163,2026-08-08,Concluído,Cartão de crédito
+1386,69,2025-06-18,Concluído,Boleto
+1387,277,2026-04-16,Enviado,Cartão de crédito
+1388,87,2026-03-12,Concluído,Cartão de crédito
+1389,225,2024-02-01,Concluído,Cartão de crédito
+1390,32,2026-07-19,Concluído,Cartão de crédito
+1391,194,2026-08-11,Concluído,Pix
+1392,124,2024-11-05,Concluído,Pix
+1393,274,2024-07-24,Concluído,Boleto
+1394,213,2024-08-31,Concluído,Cartão de crédito
+1395,164,2025-01-14,Concluído,Pix
+1396,248,2025-01-20,Concluído,Pix
+1397,185,2025-04-04,Concluído,Cartão de crédito
+1398,152,2024-05-28,Concluído,Cartão de crédito
+1399,52,2024-12-15,Cancelado,Boleto
+1400,219,2025-01-22,Concluído,Boleto
+1401,4,2024-02-25,Em processamento,Cartão de crédito
+1402,125,2024-07-03,Concluído,Cartão de débito
+1403,215,2025-07-26,Concluído,Cartão de débito
+1404,210,2026-02-19,Concluído,Cartão de crédito
+1405,259,2025-01-29,Concluído,Pix
+1406,207,2026-06-15,Concluído,Pix
+1407,157,2024-07-17,Concluído,Pix
+1408,104,2024-03-24,Concluído,Cartão de débito
+1409,48,2025-09-01,Concluído,Cartão de crédito
+1410,246,2024-02-04,Enviado,Cartão de crédito
+1411,300,2024-01-15,Concluído,Cartão de crédito
+1412,230,2025-04-06,Concluído,Cartão de crédito
+1413,42,2024-09-22,Enviado,Boleto
+1414,235,2025-01-17,Concluído,Cartão de débito
+1415,11,2026-09-01,Concluído,Pix
+1416,158,2025-07-25,Concluído,Boleto
+1417,32,2025-09-28,Concluído,Cartão de crédito
+1418,148,2024-06-08,Concluído,Pix
+1419,213,2024-09-12,Concluído,Pix
+1420,110,2026-01-12,Concluído,Cartão de crédito
+1421,279,2025-07-03,Concluído,Cartão de crédito
+1422,129,2026-05-24,Concluído,Cartão de crédito
+1423,215,2024-08-02,Concluído,Pix
+1424,227,2025-01-11,Concluído,Cartão de crédito
+1425,193,2024-11-11,Concluído,Cartão de crédito
+1426,25,2026-11-28,Concluído,Cartão de crédito
+1427,251,2024-06-09,Enviado,Cartão de débito
+1428,60,2025-07-05,Concluído,Cartão de crédito
+1429,18,2025-06-22,Concluído,Cartão de crédito
+1430,101,2024-11-27,Concluído,Boleto
+1431,76,2024-07-13,Concluído,Boleto
+1432,218,2024-02-04,Concluído,Cartão de crédito
+1433,19,2025-07-28,Concluído,Pix
+1434,143,2024-05-01,Em processamento,Boleto
+1435,202,2024-04-28,Concluído,Boleto
+1436,174,2025-05-31,Concluído,Cartão de débito
+1437,65,2025-07-22,Enviado,Cartão de crédito
+1438,189,2024-12-10,Concluído,Pix
+1439,234,2026-11-30,Em processamento,Cartão de crédito
+1440,158,2024-01-02,Concluído,Pix
+1441,207,2025-12-04,Concluído,Cartão de crédito
+1442,43,2025-08-30,Concluído,Pix
+1443,74,2025-04-19,Enviado,Boleto
+1444,23,2024-08-05,Concluído,Boleto
+1445,177,2024-01-26,Concluído,Boleto
+1446,71,2026-09-21,Concluído,Pix
+1447,124,2024-09-28,Concluído,Cartão de crédito
+1448,47,2026-04-23,Enviado,Cartão de crédito
+1449,284,2025-11-09,Concluído,Pix
+1450,140,2025-01-28,Concluído,Cartão de crédito
+1451,9,2026-10-23,Concluído,Pix
+1452,227,2026-03-25,Concluído,Boleto
+1453,280,2025-04-28,Concluído,Cartão de crédito
+1454,113,2026-06-28,Em processamento,Pix
+1455,175,2024-07-11,Concluído,Pix
+1456,246,2025-03-16,Concluído,Cartão de crédito
+1457,204,2024-05-23,Concluído,Cartão de débito
+1458,7,2024-01-11,Concluído,Cartão de crédito
+1459,244,2026-02-11,Concluído,Cartão de crédito
+1460,185,2026-10-20,Concluído,Pix
+1461,68,2026-09-01,Concluído,Boleto
+1462,190,2026-10-09,Concluído,Pix
+1463,202,2026-05-08,Concluído,Pix
+1464,229,2024-04-26,Concluído,Boleto
+1465,148,2025-11-06,Em processamento,Pix
+1466,46,2025-06-14,Enviado,Pix
+1467,68,2026-04-03,Concluído,Boleto
+1468,219,2025-05-19,Concluído,Boleto
+1469,43,2025-09-08,Concluído,Boleto
+1470,251,2024-06-07,Concluído,Cartão de crédito
+1471,277,2024-03-27,Concluído,Pix
+1472,62,2026-10-19,Concluído,Cartão de crédito
+1473,237,2024-08-05,Concluído,Cartão de crédito
+1474,294,2024-08-29,Concluído,Pix
+1475,53,2024-04-12,Enviado,Boleto
+1476,255,2025-01-10,Concluído,Cartão de crédito
+1477,92,2025-02-16,Concluído,Cartão de débito
+1478,143,2025-12-21,Concluído,Boleto
+1479,59,2026-02-13,Em processamento,Pix
+1480,190,2026-10-08,Concluído,Cartão de crédito
+1481,126,2024-05-31,Concluído,Pix
+1482,36,2026-02-03,Enviado,Cartão de crédito
+1483,49,2025-05-14,Concluído,Cartão de débito
+1484,229,2025-10-28,Em processamento,Cartão de crédito
+1485,251,2025-03-18,Concluído,Cartão de crédito
+1486,100,2026-11-17,Concluído,Boleto
+1487,42,2024-10-10,Concluído,Pix
+1488,27,2026-10-25,Enviado,Boleto
+1489,24,2025-11-17,Concluído,Pix
+1490,92,2024-08-21,Concluído,Cartão de crédito
+1491,40,2024-12-18,Concluído,Cartão de crédito
+1492,287,2024-04-11,Concluído,Boleto
+1493,92,2024-11-25,Concluído,Cartão de crédito
+1494,153,2025-08-08,Concluído,Boleto
+1495,285,2025-09-10,Concluído,Pix
+1496,44,2024-06-14,Concluído,Cartão de débito
+1497,1,2024-11-17,Concluído,Cartão de débito
+1498,285,2025-08-03,Concluído,Pix
+1499,136,2026-03-12,Em processamento,Cartão de crédito
+1500,50,2024-09-19,Concluído,Cartão de débito
+1501,286,2024-03-06,Concluído,Pix
+1502,197,2026-02-27,Concluído,Cartão de crédito
+1503,79,2024-11-22,Concluído,Cartão de crédito
+1504,191,2024-06-01,Concluído,Pix
+1505,33,2026-09-05,Concluído,Pix
+1506,73,2026-01-27,Enviado,Cartão de crédito
+1507,235,2025-08-17,Concluído,Cartão de crédito
+1508,214,2025-07-17,Concluído,Boleto
+1509,245,2026-08-19,Enviado,Cartão de crédito
+1510,212,2024-05-14,Concluído,Boleto
+1511,211,2026-01-31,Concluído,Cartão de crédito
+1512,138,2025-06-19,Concluído,Pix
+1513,164,2025-08-15,Enviado,Pix
+1514,261,2024-08-29,Concluído,Cartão de crédito
+1515,44,2025-08-21,Enviado,Cartão de crédito
+1516,78,2025-02-22,Enviado,Boleto
+1517,66,2024-10-17,Concluído,Pix
+1518,239,2024-04-08,Cancelado,Pix
+1519,7,2024-11-25,Concluído,Cartão de crédito
+1520,267,2026-09-08,Concluído,Cartão de crédito
+1521,27,2025-07-27,Concluído,Cartão de crédito
+1522,23,2026-01-05,Concluído,Pix
+1523,53,2024-12-17,Concluído,Cartão de débito
+1524,296,2026-05-20,Concluído,Cartão de crédito
+1525,83,2025-08-08,Concluído,Cartão de crédito
+1526,158,2026-11-17,Concluído,Pix
+1527,87,2026-08-23,Enviado,Boleto
+1528,95,2024-05-18,Concluído,Cartão de débito
+1529,217,2025-09-02,Concluído,Cartão de débito
+1530,49,2024-01-28,Em processamento,Cartão de crédito
+1531,283,2026-07-10,Concluído,Pix
+1532,67,2026-03-23,Concluído,Boleto
+1533,260,2024-04-22,Em processamento,Pix
+1534,195,2024-12-26,Concluído,Cartão de débito
+1535,10,2025-06-26,Concluído,Boleto
+1536,123,2026-03-13,Concluído,Pix
+1537,141,2024-03-28,Concluído,Pix
+1538,52,2026-07-30,Concluído,Cartão de crédito
+1539,158,2025-02-08,Concluído,Cartão de crédito
+1540,218,2025-05-14,Concluído,Pix
+1541,146,2025-10-14,Em processamento,Boleto
+1542,217,2025-02-01,Concluído,Pix
+1543,188,2024-09-12,Enviado,Boleto
+1544,218,2025-07-08,Cancelado,Pix
+1545,88,2026-10-21,Cancelado,Cartão de débito
+1546,194,2026-11-14,Enviado,Boleto
+1547,184,2025-10-07,Enviado,Boleto
+1548,166,2024-07-21,Concluído,Cartão de débito
+1549,30,2025-04-26,Concluído,Cartão de crédito
+1550,150,2025-03-12,Concluído,Cartão de crédito
+1551,56,2025-05-21,Concluído,Pix
+1552,197,2025-12-30,Concluído,Pix
+1553,89,2026-10-29,Concluído,Boleto
+1554,44,2026-01-07,Concluído,Cartão de crédito
+1555,291,2026-10-21,Concluído,Pix
+1556,95,2024-08-09,Concluído,Cartão de crédito
+1557,56,2024-05-10,Concluído,Pix
+1558,188,2025-10-20,Concluído,Cartão de débito
+1559,67,2024-08-29,Concluído,Boleto
+1560,252,2024-09-11,Concluído,Pix
+1561,49,2026-08-25,Concluído,Cartão de crédito
+1562,215,2026-08-24,Concluído,Cartão de crédito
+1563,152,2024-03-14,Concluído,Boleto
+1564,208,2025-05-24,Concluído,Boleto
+1565,138,2025-07-19,Concluído,Boleto
+1566,173,2025-02-25,Concluído,Cartão de débito
+1567,108,2024-12-14,Concluído,Cartão de crédito
+1568,32,2024-07-20,Concluído,Pix
+1569,177,2026-11-29,Concluído,Boleto
+1570,222,2024-06-27,Concluído,Cartão de crédito
+1571,171,2024-03-05,Enviado,Cartão de crédito
+1572,149,2025-11-18,Concluído,Cartão de crédito
+1573,91,2026-07-24,Concluído,Pix
+1574,150,2025-05-18,Em processamento,Boleto
+1575,12,2024-09-17,Concluído,Boleto
+1576,242,2026-08-06,Cancelado,Cartão de débito
+1577,41,2024-12-24,Concluído,Boleto
+1578,35,2024-11-11,Concluído,Pix
+1579,2,2025-08-16,Concluído,Cartão de crédito
+1580,250,2026-04-16,Concluído,Cartão de crédito
+1581,215,2024-10-03,Concluído,Pix
+1582,220,2025-10-29,Em processamento,Cartão de crédito
+1583,214,2025-06-14,Concluído,Pix
+1584,126,2026-03-09,Cancelado,Cartão de crédito
+1585,91,2024-07-18,Concluído,Pix
+1586,284,2024-11-03,Concluído,Cartão de crédito
+1587,258,2024-12-01,Concluído,Pix
+1588,161,2026-06-25,Concluído,Pix
+1589,57,2026-03-16,Concluído,Boleto
+1590,167,2024-08-09,Concluído,Pix
+1591,295,2024-06-24,Cancelado,Cartão de débito
+1592,200,2025-01-15,Em processamento,Pix
+1593,230,2025-04-17,Concluído,Cartão de crédito
+1594,242,2025-06-08,Em processamento,Cartão de crédito
+1595,232,2024-04-26,Enviado,Pix
+1596,111,2026-06-26,Concluído,Cartão de débito
+1597,272,2025-05-24,Concluído,Cartão de crédito
+1598,204,2026-08-23,Enviado,Boleto
+1599,278,2024-09-13,Concluído,Cartão de crédito
+1600,131,2025-07-23,Concluído,Cartão de crédito
+1601,275,2024-03-23,Cancelado,Boleto
+1602,265,2025-03-15,Concluído,Cartão de crédito
+1603,63,2024-08-13,Enviado,Cartão de crédito
+1604,236,2025-11-15,Concluído,Pix
+1605,165,2024-09-22,Concluído,Cartão de crédito
+1606,157,2024-09-15,Concluído,Pix
+1607,164,2026-07-13,Concluído,Pix
+1608,16,2024-06-27,Concluído,Boleto
+1609,171,2026-06-04,Concluído,Cartão de crédito
+1610,283,2024-01-06,Concluído,Cartão de crédito
+1611,297,2025-10-03,Cancelado,Pix
+1612,21,2024-10-07,Concluído,Pix
+1613,228,2026-09-04,Concluído,Cartão de débito
+1614,9,2025-01-03,Concluído,Pix
+1615,88,2024-05-09,Concluído,Pix
+1616,161,2026-06-15,Concluído,Boleto
+1617,34,2024-03-17,Concluído,Cartão de crédito
+1618,108,2025-10-18,Cancelado,Cartão de crédito
+1619,141,2024-06-25,Concluído,Boleto
+1620,157,2026-06-20,Concluído,Cartão de débito
+1621,9,2026-11-20,Concluído,Cartão de crédito
+1622,106,2025-09-06,Enviado,Pix
+1623,194,2024-05-22,Concluído,Cartão de crédito
+1624,141,2025-08-27,Concluído,Boleto
+1625,149,2026-07-12,Concluído,Pix
+1626,238,2024-02-10,Enviado,Pix
+1627,2,2024-10-07,Concluído,Boleto
+1628,149,2025-01-16,Concluído,Cartão de crédito
+1629,180,2025-08-21,Enviado,Boleto
+1630,255,2024-08-04,Concluído,Cartão de crédito
+1631,294,2024-01-13,Concluído,Boleto
+1632,117,2026-04-13,Concluído,Cartão de crédito
+1633,65,2024-07-26,Concluído,Pix
+1634,232,2024-01-05,Concluído,Cartão de crédito
+1635,199,2025-05-04,Concluído,Cartão de débito
+1636,5,2026-02-20,Concluído,Boleto
+1637,74,2025-06-04,Concluído,Boleto
+1638,292,2025-12-26,Concluído,Boleto
+1639,63,2026-10-12,Enviado,Boleto
+1640,284,2026-03-06,Concluído,Cartão de débito
+1641,166,2024-12-01,Concluído,Cartão de débito
+1642,247,2026-08-06,Concluído,Cartão de crédito
+1643,194,2026-03-19,Concluído,Cartão de crédito
+1644,259,2025-04-11,Concluído,Pix
+1645,180,2025-12-29,Concluído,Cartão de crédito
+1646,259,2025-08-25,Concluído,Boleto
+1647,74,2025-02-07,Concluído,Cartão de crédito
+1648,222,2024-09-03,Concluído,Cartão de crédito
+1649,162,2024-10-19,Concluído,Boleto
+1650,133,2026-03-08,Concluído,Boleto
+1651,210,2026-01-19,Em processamento,Cartão de crédito
+1652,285,2026-07-04,Concluído,Boleto
+1653,211,2024-08-21,Concluído,Cartão de crédito
+1654,265,2024-10-18,Concluído,Boleto
+1655,17,2026-02-25,Enviado,Pix
+1656,300,2026-06-29,Concluído,Pix
+1657,96,2025-08-27,Concluído,Cartão de crédito
+1658,267,2024-10-28,Cancelado,Pix
+1659,35,2026-05-26,Concluído,Boleto
+1660,223,2026-09-11,Concluído,Cartão de crédito
+1661,192,2025-07-08,Cancelado,Pix
+1662,120,2024-10-31,Cancelado,Cartão de crédito
+1663,21,2024-12-19,Concluído,Cartão de débito
+1664,40,2025-12-03,Concluído,Cartão de crédito
+1665,126,2024-07-22,Concluído,Pix
+1666,12,2025-12-31,Concluído,Pix
+1667,57,2025-06-08,Concluído,Boleto
+1668,140,2026-03-12,Concluído,Cartão de crédito
+1669,234,2026-09-29,Em processamento,Cartão de crédito
+1670,275,2025-11-08,Em processamento,Cartão de crédito
+1671,240,2024-04-03,Concluído,Pix
+1672,270,2024-08-27,Concluído,Cartão de crédito
+1673,189,2024-09-17,Concluído,Cartão de débito
+1674,233,2025-11-15,Concluído,Cartão de débito
+1675,38,2025-09-27,Concluído,Cartão de crédito
+1676,57,2025-08-25,Concluído,Cartão de crédito
+1677,71,2025-01-17,Concluído,Boleto
+1678,39,2024-12-21,Concluído,Cartão de crédito
+1679,244,2025-12-19,Concluído,Cartão de crédito
+1680,204,2024-09-02,Concluído,Boleto
+1681,54,2024-10-12,Concluído,Cartão de crédito
+1682,53,2026-09-15,Concluído,Cartão de crédito
+1683,204,2025-12-28,Concluído,Pix
+1684,43,2024-12-25,Enviado,Cartão de crédito
+1685,25,2026-04-24,Concluído,Cartão de crédito
+1686,22,2024-05-13,Concluído,Cartão de crédito
+1687,198,2026-11-01,Concluído,Pix
+1688,115,2025-08-03,Concluído,Boleto
+1689,201,2025-02-02,Concluído,Cartão de crédito
+1690,286,2024-02-12,Concluído,Boleto
+1691,248,2024-08-09,Concluído,Pix
+1692,182,2025-10-06,Concluído,Pix
+1693,169,2024-08-08,Concluído,Cartão de crédito
+1694,201,2026-11-14,Cancelado,Cartão de crédito
+1695,21,2024-09-08,Concluído,Pix
+1696,39,2026-03-04,Concluído,Pix
+1697,234,2024-01-12,Concluído,Pix
+1698,92,2024-09-13,Concluído,Pix
+1699,94,2024-11-18,Concluído,Cartão de crédito
+1700,81,2026-04-11,Concluído,Cartão de crédito
+1701,194,2026-02-02,Concluído,Cartão de crédito
+1702,209,2026-07-04,Concluído,Pix
+1703,215,2025-08-07,Concluído,Pix
+1704,183,2026-05-15,Concluído,Boleto
+1705,31,2026-10-05,Concluído,Cartão de crédito
+1706,20,2024-11-25,Enviado,Cartão de débito
+1707,19,2025-09-01,Concluído,Pix
+1708,55,2025-09-18,Concluído,Cartão de crédito
+1709,120,2026-04-28,Concluído,Boleto
+1710,144,2025-06-10,Concluído,Cartão de débito
+1711,55,2026-08-20,Enviado,Boleto
+1712,272,2025-04-22,Concluído,Cartão de crédito
+1713,182,2024-12-29,Concluído,Pix
+1714,19,2025-05-06,Concluído,Boleto
+1715,48,2025-09-08,Concluído,Cartão de crédito
+1716,291,2024-12-07,Concluído,Cartão de crédito
+1717,166,2025-09-19,Concluído,Cartão de crédito
+1718,267,2026-03-16,Concluído,Boleto
+1719,64,2026-09-17,Concluído,Cartão de crédito
+1720,42,2024-04-07,Concluído,Cartão de crédito
+1721,142,2026-11-09,Em processamento,Cartão de crédito
+1722,180,2024-05-26,Cancelado,Cartão de crédito
+1723,170,2025-11-20,Concluído,Cartão de crédito
+1724,123,2024-05-14,Concluído,Pix
+1725,294,2025-08-14,Concluído,Boleto
+1726,148,2024-01-21,Enviado,Cartão de débito
+1727,170,2025-04-23,Concluído,Pix
+1728,278,2026-10-07,Concluído,Cartão de crédito
+1729,34,2025-10-07,Cancelado,Cartão de crédito
+1730,226,2024-02-24,Concluído,Cartão de crédito
+1731,271,2025-04-23,Concluído,Cartão de crédito
+1732,75,2026-02-28,Concluído,Pix
+1733,1,2026-08-29,Concluído,Boleto
+1734,158,2026-05-24,Em processamento,Pix
+1735,61,2026-02-18,Concluído,Pix
+1736,21,2024-06-07,Em processamento,Boleto
+1737,209,2026-01-16,Concluído,Cartão de crédito
+1738,297,2024-04-08,Concluído,Cartão de crédito
+1739,204,2024-10-24,Concluído,Boleto
+1740,271,2024-09-06,Concluído,Cartão de crédito
+1741,10,2026-06-23,Em processamento,Pix
+1742,2,2025-12-06,Concluído,Cartão de crédito
+1743,294,2026-02-03,Enviado,Cartão de crédito
+1744,1,2024-03-13,Concluído,Cartão de crédito
+1745,111,2024-04-23,Enviado,Cartão de crédito
+1746,10,2024-01-17,Concluído,Pix
+1747,94,2024-10-01,Cancelado,Boleto
+1748,42,2026-10-16,Em processamento,Pix
+1749,262,2025-07-20,Concluído,Boleto
+1750,274,2024-02-26,Concluído,Pix
+1751,71,2026-08-07,Concluído,Cartão de crédito
+1752,197,2025-02-15,Concluído,Boleto
+1753,247,2026-04-22,Concluído,Cartão de crédito
+1754,107,2026-05-21,Concluído,Cartão de crédito
+1755,59,2024-09-01,Concluído,Pix
+1756,213,2025-03-31,Concluído,Cartão de crédito
+1757,245,2024-11-03,Concluído,Boleto
+1758,124,2024-05-30,Concluído,Pix
+1759,296,2026-11-10,Concluído,Cartão de crédito
+1760,198,2024-09-10,Em processamento,Pix
+1761,44,2025-01-04,Concluído,Pix
+1762,161,2025-10-15,Concluído,Pix
+1763,198,2025-06-25,Enviado,Cartão de débito
+1764,127,2026-02-12,Em processamento,Boleto
+1765,101,2024-02-28,Concluído,Pix
+1766,165,2024-01-26,Concluído,Cartão de crédito
+1767,168,2026-04-26,Concluído,Cartão de crédito
+1768,105,2025-05-29,Concluído,Cartão de débito
+1769,67,2026-07-12,Concluído,Cartão de crédito
+1770,296,2026-02-08,Concluído,Cartão de débito
+1771,97,2025-09-22,Concluído,Pix
+1772,163,2026-03-18,Concluído,Pix
+1773,30,2026-04-18,Concluído,Cartão de crédito
+1774,8,2026-02-03,Concluído,Pix
+1775,84,2024-10-31,Concluído,Cartão de crédito
+1776,201,2025-12-10,Concluído,Cartão de crédito
+1777,220,2025-08-24,Concluído,Pix
+1778,284,2025-08-07,Concluído,Cartão de crédito
+1779,163,2026-02-07,Concluído,Cartão de crédito
+1780,23,2025-12-12,Concluído,Pix
+1781,170,2026-10-30,Concluído,Cartão de crédito
+1782,265,2026-06-27,Cancelado,Cartão de crédito
+1783,132,2025-07-12,Concluído,Pix
+1784,258,2025-03-17,Em processamento,Cartão de crédito
+1785,176,2024-09-12,Concluído,Cartão de crédito
+1786,8,2024-03-03,Em processamento,Boleto
+1787,282,2025-10-05,Concluído,Pix
+1788,17,2024-11-12,Cancelado,Cartão de crédito
+1789,134,2025-11-07,Concluído,Cartão de crédito
+1790,131,2026-08-17,Cancelado,Boleto
+1791,108,2025-11-13,Concluído,Pix
+1792,138,2025-07-14,Cancelado,Pix
+1793,138,2026-08-30,Concluído,Pix
+1794,276,2024-04-05,Concluído,Pix
+1795,156,2026-01-16,Concluído,Cartão de crédito
+1796,278,2025-09-09,Concluído,Cartão de crédito
+1797,82,2025-04-18,Concluído,Cartão de crédito
+1798,96,2025-06-04,Enviado,Cartão de débito
+1799,5,2024-09-26,Concluído,Pix
+1800,70,2025-03-02,Concluído,Boleto
